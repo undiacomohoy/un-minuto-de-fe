@@ -1,0 +1,1765 @@
+[
+ {
+  "n": 1,
+  "bloque": "Los comienzos",
+  "titulo": "En el principio: la creación",
+  "pasaje": "Génesis 1:1–2:3"
+ },
+ {
+  "n": 2,
+  "bloque": "Los comienzos",
+  "titulo": "El huerto del Edén: Adán y Eva",
+  "pasaje": "Génesis 2:4-25"
+ },
+ {
+  "n": 3,
+  "bloque": "Los comienzos",
+  "titulo": "La serpiente y la caída",
+  "pasaje": "Génesis 3"
+ },
+ {
+  "n": 4,
+  "bloque": "Los comienzos",
+  "titulo": "Caín y Abel",
+  "pasaje": "Génesis 4:1-16"
+ },
+ {
+  "n": 5,
+  "bloque": "Los comienzos",
+  "titulo": "De Caín a Set: las primeras generaciones",
+  "pasaje": "Génesis 4:17–5:32"
+ },
+ {
+  "n": 6,
+  "bloque": "Los comienzos",
+  "titulo": "Noé y el mundo antes del diluvio",
+  "pasaje": "Génesis 6:1-22"
+ },
+ {
+  "n": 7,
+  "bloque": "Los comienzos",
+  "titulo": "El diluvio",
+  "pasaje": "Génesis 7–8"
+ },
+ {
+  "n": 8,
+  "bloque": "Los comienzos",
+  "titulo": "El arco iris: el pacto con Noé",
+  "pasaje": "Génesis 9"
+ },
+ {
+  "n": 9,
+  "bloque": "Los comienzos",
+  "titulo": "Las naciones después del diluvio",
+  "pasaje": "Génesis 10"
+ },
+ {
+  "n": 10,
+  "bloque": "Los comienzos",
+  "titulo": "La torre de Babel",
+  "pasaje": "Génesis 11:1-9"
+ },
+ {
+  "n": 11,
+  "bloque": "Los comienzos",
+  "titulo": "De Sem a Taré: el camino hacia Abram",
+  "pasaje": "Génesis 11:10-32"
+ },
+ {
+  "n": 12,
+  "bloque": "Los patriarcas",
+  "titulo": "El llamado de Abram",
+  "pasaje": "Génesis 12"
+ },
+ {
+  "n": 13,
+  "bloque": "Los patriarcas",
+  "titulo": "Abram y Lot se separan",
+  "pasaje": "Génesis 13"
+ },
+ {
+  "n": 14,
+  "bloque": "Los patriarcas",
+  "titulo": "Abram rescata a Lot y conoce a Melquisedec",
+  "pasaje": "Génesis 14"
+ },
+ {
+  "n": 15,
+  "bloque": "Los patriarcas",
+  "titulo": "El pacto de las estrellas",
+  "pasaje": "Génesis 15"
+ },
+ {
+  "n": 16,
+  "bloque": "Los patriarcas",
+  "titulo": "Agar e Ismael",
+  "pasaje": "Génesis 16"
+ },
+ {
+  "n": 17,
+  "bloque": "Los patriarcas",
+  "titulo": "Abram se convierte en Abraham",
+  "pasaje": "Génesis 17"
+ },
+ {
+  "n": 18,
+  "bloque": "Los patriarcas",
+  "titulo": "Tres visitantes en la tienda de Abraham",
+  "pasaje": "Génesis 18"
+ },
+ {
+  "n": 19,
+  "bloque": "Los patriarcas",
+  "titulo": "Sodoma y Gomorra",
+  "pasaje": "Génesis 19"
+ },
+ {
+  "n": 20,
+  "bloque": "Los patriarcas",
+  "titulo": "Abraham y Abimelec",
+  "pasaje": "Génesis 20"
+ },
+ {
+  "n": 21,
+  "bloque": "Los patriarcas",
+  "titulo": "Nace Isaac",
+  "pasaje": "Génesis 21"
+ },
+ {
+  "n": 22,
+  "bloque": "Los patriarcas",
+  "titulo": "El sacrificio de Isaac",
+  "pasaje": "Génesis 22"
+ },
+ {
+  "n": 23,
+  "bloque": "Los patriarcas",
+  "titulo": "Muere Sara",
+  "pasaje": "Génesis 23"
+ },
+ {
+  "n": 24,
+  "bloque": "Los patriarcas",
+  "titulo": "Una esposa para Isaac: Rebeca",
+  "pasaje": "Génesis 24"
+ },
+ {
+  "n": 25,
+  "bloque": "Los patriarcas",
+  "titulo": "Esaú y Jacob: los mellizos",
+  "pasaje": "Génesis 25"
+ },
+ {
+  "n": 26,
+  "bloque": "Los patriarcas",
+  "titulo": "Isaac en Gerar y los pozos",
+  "pasaje": "Génesis 26"
+ },
+ {
+  "n": 27,
+  "bloque": "Los patriarcas",
+  "titulo": "Jacob roba la bendición",
+  "pasaje": "Génesis 27"
+ },
+ {
+  "n": 28,
+  "bloque": "Los patriarcas",
+  "titulo": "El sueño de la escalera en Betel",
+  "pasaje": "Génesis 28"
+ },
+ {
+  "n": 29,
+  "bloque": "Los patriarcas",
+  "titulo": "Jacob con Labán: Raquel y Lea",
+  "pasaje": "Génesis 29"
+ },
+ {
+  "n": 30,
+  "bloque": "Los patriarcas",
+  "titulo": "Los hijos de Jacob y sus rebaños",
+  "pasaje": "Génesis 30–31"
+ },
+ {
+  "n": 31,
+  "bloque": "Los patriarcas",
+  "titulo": "Jacob lucha con el ángel",
+  "pasaje": "Génesis 32"
+ },
+ {
+  "n": 32,
+  "bloque": "Los patriarcas",
+  "titulo": "Jacob y Esaú se reencuentran",
+  "pasaje": "Génesis 33"
+ },
+ {
+  "n": 33,
+  "bloque": "Los patriarcas",
+  "titulo": "Dina y Siquem",
+  "pasaje": "Génesis 34–35"
+ },
+ {
+  "n": 34,
+  "bloque": "Los patriarcas",
+  "titulo": "José, el soñador, y sus hermanos",
+  "pasaje": "Génesis 37"
+ },
+ {
+  "n": 35,
+  "bloque": "Los patriarcas",
+  "titulo": "Judá y Tamar",
+  "pasaje": "Génesis 38"
+ },
+ {
+  "n": 36,
+  "bloque": "Los patriarcas",
+  "titulo": "José en casa de Potifar",
+  "pasaje": "Génesis 39"
+ },
+ {
+  "n": 37,
+  "bloque": "Los patriarcas",
+  "titulo": "José en la cárcel: copero y panadero",
+  "pasaje": "Génesis 40"
+ },
+ {
+  "n": 38,
+  "bloque": "Los patriarcas",
+  "titulo": "José ante el faraón",
+  "pasaje": "Génesis 41"
+ },
+ {
+  "n": 39,
+  "bloque": "Los patriarcas",
+  "titulo": "Los hermanos viajan a Egipto",
+  "pasaje": "Génesis 42–43"
+ },
+ {
+  "n": 40,
+  "bloque": "Los patriarcas",
+  "titulo": "La copa de plata",
+  "pasaje": "Génesis 44"
+ },
+ {
+  "n": 41,
+  "bloque": "Los patriarcas",
+  "titulo": "José se da a conocer",
+  "pasaje": "Génesis 45"
+ },
+ {
+  "n": 42,
+  "bloque": "Los patriarcas",
+  "titulo": "Jacob baja a Egipto",
+  "pasaje": "Génesis 46–47"
+ },
+ {
+  "n": 43,
+  "bloque": "Los patriarcas",
+  "titulo": "Las bendiciones de Jacob",
+  "pasaje": "Génesis 48–49"
+ },
+ {
+  "n": 44,
+  "bloque": "Los patriarcas",
+  "titulo": "La muerte de Jacob y de José",
+  "pasaje": "Génesis 50"
+ },
+ {
+  "n": 45,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Esclavos en Egipto",
+  "pasaje": "Éxodo 1"
+ },
+ {
+  "n": 46,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "El niño en la canasta: nace Moisés",
+  "pasaje": "Éxodo 2"
+ },
+ {
+  "n": 47,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "La zarza ardiente",
+  "pasaje": "Éxodo 3–4"
+ },
+ {
+  "n": 48,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Moisés ante el faraón",
+  "pasaje": "Éxodo 5–6"
+ },
+ {
+  "n": 49,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Las primeras plagas: sangre, ranas, piojos y moscas",
+  "pasaje": "Éxodo 7–8"
+ },
+ {
+  "n": 50,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Las plagas del ganado, las úlceras y el granizo",
+  "pasaje": "Éxodo 9"
+ },
+ {
+  "n": 51,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Langostas y tres días de oscuridad",
+  "pasaje": "Éxodo 10"
+ },
+ {
+  "n": 52,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "La Pascua y la última plaga",
+  "pasaje": "Éxodo 11–12:30"
+ },
+ {
+  "n": 53,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "La salida de Egipto",
+  "pasaje": "Éxodo 12:31–13:22"
+ },
+ {
+  "n": 54,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "El cruce del mar Rojo",
+  "pasaje": "Éxodo 14"
+ },
+ {
+  "n": 55,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "El cántico de Moisés y las aguas amargas",
+  "pasaje": "Éxodo 15"
+ },
+ {
+  "n": 56,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "El maná y las codornices",
+  "pasaje": "Éxodo 16"
+ },
+ {
+  "n": 57,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Agua de la roca y la batalla contra Amalec",
+  "pasaje": "Éxodo 17"
+ },
+ {
+  "n": 58,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "El consejo de Jetro",
+  "pasaje": "Éxodo 18"
+ },
+ {
+  "n": 59,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Frente al monte Sinaí",
+  "pasaje": "Éxodo 19"
+ },
+ {
+  "n": 60,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Los Diez Mandamientos",
+  "pasaje": "Éxodo 20"
+ },
+ {
+  "n": 61,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Las leyes para vivir en comunidad",
+  "pasaje": "Éxodo 21–23"
+ },
+ {
+  "n": 62,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "El pacto en el monte",
+  "pasaje": "Éxodo 24"
+ },
+ {
+  "n": 63,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Las instrucciones para el tabernáculo",
+  "pasaje": "Éxodo 25–31"
+ },
+ {
+  "n": 64,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "El becerro de oro",
+  "pasaje": "Éxodo 32"
+ },
+ {
+  "n": 65,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Moisés pide ver la gloria de Dios",
+  "pasaje": "Éxodo 33–34"
+ },
+ {
+  "n": 66,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Se levanta el tabernáculo",
+  "pasaje": "Éxodo 35–40"
+ },
+ {
+  "n": 67,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Aarón y sus hijos: los sacerdotes",
+  "pasaje": "Levítico 8–10"
+ },
+ {
+  "n": 68,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "El Día de la Expiación",
+  "pasaje": "Levítico 16"
+ },
+ {
+  "n": 69,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Las fiestas de Israel y el año del jubileo",
+  "pasaje": "Levítico 23, 25"
+ },
+ {
+  "n": 70,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "El censo y el orden del campamento",
+  "pasaje": "Números 1–4"
+ },
+ {
+  "n": 71,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "La bendición sacerdotal y las ofrendas de los jefes",
+  "pasaje": "Números 6–7"
+ },
+ {
+  "n": 72,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Quejas en el desierto: codornices y Miriam",
+  "pasaje": "Números 11–12"
+ },
+ {
+  "n": 73,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Los doce espías",
+  "pasaje": "Números 13–14"
+ },
+ {
+  "n": 74,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "La rebelión de Coré",
+  "pasaje": "Números 16–17"
+ },
+ {
+  "n": 75,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Moisés golpea la roca",
+  "pasaje": "Números 20"
+ },
+ {
+  "n": 76,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "La serpiente de bronce",
+  "pasaje": "Números 21"
+ },
+ {
+  "n": 77,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Balaam y la burra",
+  "pasaje": "Números 22–24"
+ },
+ {
+  "n": 78,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Josué es elegido sucesor de Moisés",
+  "pasaje": "Números 27"
+ },
+ {
+  "n": 79,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Moisés recuerda el camino",
+  "pasaje": "Deuteronomio 1–4"
+ },
+ {
+  "n": 80,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Escucha, Israel: el Shemá",
+  "pasaje": "Deuteronomio 5–6"
+ },
+ {
+  "n": 81,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Bendición o maldición: elige la vida",
+  "pasaje": "Deuteronomio 27–30"
+ },
+ {
+  "n": 82,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "Las últimas palabras de Moisés",
+  "pasaje": "Deuteronomio 31–33"
+ },
+ {
+  "n": 83,
+  "bloque": "Éxodo y el desierto",
+  "titulo": "La muerte de Moisés en el monte Nebo",
+  "pasaje": "Deuteronomio 34"
+ },
+ {
+  "n": 84,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Rahab y los espías",
+  "pasaje": "Josué 1–2"
+ },
+ {
+  "n": 85,
+  "bloque": "La conquista y los jueces",
+  "titulo": "El cruce del Jordán",
+  "pasaje": "Josué 3–4"
+ },
+ {
+  "n": 86,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Los muros de Jericó",
+  "pasaje": "Josué 5–6"
+ },
+ {
+  "n": 87,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Acán y la derrota en Hai",
+  "pasaje": "Josué 7–8"
+ },
+ {
+  "n": 88,
+  "bloque": "La conquista y los jueces",
+  "titulo": "El sol se detiene en Gabaón",
+  "pasaje": "Josué 9–10"
+ },
+ {
+  "n": 89,
+  "bloque": "La conquista y los jueces",
+  "titulo": "El reparto de la tierra y la montaña de Caleb",
+  "pasaje": "Josué 11–14"
+ },
+ {
+  "n": 90,
+  "bloque": "La conquista y los jueces",
+  "titulo": "La despedida de Josué: elegid hoy",
+  "pasaje": "Josué 23–24"
+ },
+ {
+  "n": 91,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Otoniel y Aod: los primeros jueces",
+  "pasaje": "Jueces 1–3"
+ },
+ {
+  "n": 92,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Débora, Barac y Jael",
+  "pasaje": "Jueces 4–5"
+ },
+ {
+  "n": 93,
+  "bloque": "La conquista y los jueces",
+  "titulo": "El llamado de Gedeón",
+  "pasaje": "Jueces 6"
+ },
+ {
+  "n": 94,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Los trescientos de Gedeón",
+  "pasaje": "Jueces 7–8"
+ },
+ {
+  "n": 95,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Abimelec, el rey que mató a sus hermanos",
+  "pasaje": "Jueces 9"
+ },
+ {
+  "n": 96,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Jefté y su promesa",
+  "pasaje": "Jueces 10–12"
+ },
+ {
+  "n": 97,
+  "bloque": "La conquista y los jueces",
+  "titulo": "El nacimiento de Sansón",
+  "pasaje": "Jueces 13"
+ },
+ {
+  "n": 98,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Sansón, el león y las zorras",
+  "pasaje": "Jueces 14–15"
+ },
+ {
+  "n": 99,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Sansón y Dalila",
+  "pasaje": "Jueces 16"
+ },
+ {
+  "n": 100,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Los últimos días de los jueces",
+  "pasaje": "Jueces 17–21"
+ },
+ {
+  "n": 101,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Noemí y Rut: el camino de regreso",
+  "pasaje": "Rut 1"
+ },
+ {
+  "n": 102,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Rut en el campo de Booz",
+  "pasaje": "Rut 2–3"
+ },
+ {
+  "n": 103,
+  "bloque": "La conquista y los jueces",
+  "titulo": "Booz redime a Rut",
+  "pasaje": "Rut 4"
+ },
+ {
+  "n": 104,
+  "bloque": "Los reyes",
+  "titulo": "Ana y su oración",
+  "pasaje": "1 Samuel 1–2:11"
+ },
+ {
+  "n": 105,
+  "bloque": "Los reyes",
+  "titulo": "Samuel oye la voz de Dios",
+  "pasaje": "1 Samuel 2:12–3",
+  "datos": "Eli y la caída de su casa"
+ },
+ {
+  "n": 106,
+  "bloque": "Los reyes",
+  "titulo": "El arca capturada por los filisteos",
+  "pasaje": "1 Samuel 4–7"
+ },
+ {
+  "n": 107,
+  "bloque": "Los reyes",
+  "titulo": "Israel pide un rey",
+  "pasaje": "1 Samuel 8"
+ },
+ {
+  "n": 108,
+  "bloque": "Los reyes",
+  "titulo": "Saúl, el rey que buscaba burras",
+  "pasaje": "1 Samuel 9–10"
+ },
+ {
+  "n": 109,
+  "bloque": "Los reyes",
+  "titulo": "Saúl vence y comete su primer error",
+  "pasaje": "1 Samuel 11–13"
+ },
+ {
+  "n": 110,
+  "bloque": "Los reyes",
+  "titulo": "Jonatán y la batalla de Micmas",
+  "pasaje": "1 Samuel 14"
+ },
+ {
+  "n": 111,
+  "bloque": "Los reyes",
+  "titulo": "Dios rechaza a Saúl",
+  "pasaje": "1 Samuel 15"
+ },
+ {
+  "n": 112,
+  "bloque": "Los reyes",
+  "titulo": "Samuel unge a David",
+  "pasaje": "1 Samuel 16:1-13"
+ },
+ {
+  "n": 113,
+  "bloque": "Los reyes",
+  "titulo": "David toca el arpa para Saúl",
+  "pasaje": "1 Samuel 16:14-23"
+ },
+ {
+  "n": 114,
+  "bloque": "Los reyes",
+  "titulo": "David y Goliat",
+  "pasaje": "1 Samuel 17"
+ },
+ {
+  "n": 115,
+  "bloque": "Los reyes",
+  "titulo": "Jonatán y David: una amistad",
+  "pasaje": "1 Samuel 18–20"
+ },
+ {
+  "n": 116,
+  "bloque": "Los reyes",
+  "titulo": "David huye de Saúl",
+  "pasaje": "1 Samuel 21–22"
+ },
+ {
+  "n": 117,
+  "bloque": "Los reyes",
+  "titulo": "David perdona a Saúl en la cueva",
+  "pasaje": "1 Samuel 23–24"
+ },
+ {
+  "n": 118,
+  "bloque": "Los reyes",
+  "titulo": "Abigail, Nabal y David",
+  "pasaje": "1 Samuel 25"
+ },
+ {
+  "n": 119,
+  "bloque": "Los reyes",
+  "titulo": "David perdona a Saúl otra vez",
+  "pasaje": "1 Samuel 26–27"
+ },
+ {
+  "n": 120,
+  "bloque": "Los reyes",
+  "titulo": "La noche de Endor",
+  "pasaje": "1 Samuel 28"
+ },
+ {
+  "n": 121,
+  "bloque": "Los reyes",
+  "titulo": "Muerte de Saúl y Jonatán",
+  "pasaje": "1 Samuel 29–31; 2 Samuel 1"
+ },
+ {
+  "n": 122,
+  "bloque": "Los reyes",
+  "titulo": "David, rey de Judá y de Israel",
+  "pasaje": "2 Samuel 2–5",
+  "datos": "Guerra entre las casas de Saúl y de David; Abner y Joab; lista de los valientes de David (1 Crónicas 11–12)"
+ },
+ {
+  "n": 123,
+  "bloque": "Los reyes",
+  "titulo": "El arca llega a Jerusalén",
+  "pasaje": "2 Samuel 6"
+ },
+ {
+  "n": 124,
+  "bloque": "Los reyes",
+  "titulo": "El pacto con David",
+  "pasaje": "2 Samuel 7",
+  "datos": "Victorias militares de David (2 Samuel 8, 10)"
+ },
+ {
+  "n": 125,
+  "bloque": "Los reyes",
+  "titulo": "David y Mefiboset",
+  "pasaje": "2 Samuel 9"
+ },
+ {
+  "n": 126,
+  "bloque": "Los reyes",
+  "titulo": "David y Betsabé",
+  "pasaje": "2 Samuel 11"
+ },
+ {
+  "n": 127,
+  "bloque": "Los reyes",
+  "titulo": "Natán confronta a David",
+  "pasaje": "2 Samuel 12"
+ },
+ {
+  "n": 128,
+  "bloque": "Los reyes",
+  "titulo": "Amnón y Tamar",
+  "pasaje": "2 Samuel 13"
+ },
+ {
+  "n": 129,
+  "bloque": "Los reyes",
+  "titulo": "Absalón se rebela",
+  "pasaje": "2 Samuel 14–15"
+ },
+ {
+  "n": 130,
+  "bloque": "Los reyes",
+  "titulo": "David huye de Jerusalén",
+  "pasaje": "2 Samuel 16–17"
+ },
+ {
+  "n": 131,
+  "bloque": "Los reyes",
+  "titulo": "La muerte de Absalón",
+  "pasaje": "2 Samuel 18–19"
+ },
+ {
+  "n": 132,
+  "bloque": "Los reyes",
+  "titulo": "Los últimos años de David",
+  "pasaje": "2 Samuel 21–24",
+  "datos": "El censo y la peste; preparativos del templo (1 Crónicas 21–29)"
+ },
+ {
+  "n": 133,
+  "bloque": "Los reyes",
+  "titulo": "Salomón sube al trono",
+  "pasaje": "1 Reyes 1–2"
+ },
+ {
+  "n": 134,
+  "bloque": "Los reyes",
+  "titulo": "El sueño de la sabiduría",
+  "pasaje": "1 Reyes 3:1-15"
+ },
+ {
+  "n": 135,
+  "bloque": "Los reyes",
+  "titulo": "Dos madres ante Salomón",
+  "pasaje": "1 Reyes 3:16-28"
+ },
+ {
+  "n": 136,
+  "bloque": "Los reyes",
+  "titulo": "Salomón construye el templo",
+  "pasaje": "1 Reyes 5–8",
+  "datos": "Versión paralela en 2 Crónicas 2–7"
+ },
+ {
+  "n": 137,
+  "bloque": "Los reyes",
+  "titulo": "La reina de Sabá",
+  "pasaje": "1 Reyes 9–10"
+ },
+ {
+  "n": 138,
+  "bloque": "Los reyes",
+  "titulo": "Salomón se aparta",
+  "pasaje": "1 Reyes 11"
+ },
+ {
+  "n": 139,
+  "bloque": "Los reyes",
+  "titulo": "El reino se divide",
+  "pasaje": "1 Reyes 12–14",
+  "datos": "Roboam y Jeroboam; reyes de Judá y de Israel hasta Acab (1 Reyes 15–16; 2 Crónicas 10–20)"
+ },
+ {
+  "n": 140,
+  "bloque": "Los reyes",
+  "titulo": "Elías y la viuda de Sarepta",
+  "pasaje": "1 Reyes 17"
+ },
+ {
+  "n": 141,
+  "bloque": "Los reyes",
+  "titulo": "Elías en el monte Carmelo",
+  "pasaje": "1 Reyes 18"
+ },
+ {
+  "n": 142,
+  "bloque": "Los reyes",
+  "titulo": "Elías en el monte Horeb",
+  "pasaje": "1 Reyes 19"
+ },
+ {
+  "n": 143,
+  "bloque": "Los reyes",
+  "titulo": "La viña de Nabot",
+  "pasaje": "1 Reyes 20–21"
+ },
+ {
+  "n": 144,
+  "bloque": "Los reyes",
+  "titulo": "El final de Acab",
+  "pasaje": "1 Reyes 22"
+ },
+ {
+  "n": 145,
+  "bloque": "Los reyes",
+  "titulo": "Elías sube al cielo",
+  "pasaje": "2 Reyes 1–2"
+ },
+ {
+  "n": 146,
+  "bloque": "Los reyes",
+  "titulo": "Eliseo: el aceite de la viuda y el hijo de la sunamita",
+  "pasaje": "2 Reyes 3–4"
+ },
+ {
+  "n": 147,
+  "bloque": "Los reyes",
+  "titulo": "Naamán, el general leproso",
+  "pasaje": "2 Reyes 5"
+ },
+ {
+  "n": 148,
+  "bloque": "Los reyes",
+  "titulo": "El hacha que flotó y el ejército ciego",
+  "pasaje": "2 Reyes 6:1-23"
+ },
+ {
+  "n": 149,
+  "bloque": "Los reyes",
+  "titulo": "Los cuatro leprosos de Samaria",
+  "pasaje": "2 Reyes 6:24–7"
+ },
+ {
+  "n": 150,
+  "bloque": "Los reyes",
+  "titulo": "Jehú y la reina Atalía",
+  "pasaje": "2 Reyes 8–11",
+  "datos": "Joás y la reparación del templo (2 Reyes 12; 2 Crónicas 24)"
+ },
+ {
+  "n": 151,
+  "bloque": "Los reyes",
+  "titulo": "Jonás huye de Dios",
+  "pasaje": "Jonás 1–2"
+ },
+ {
+  "n": 152,
+  "bloque": "Los reyes",
+  "titulo": "Jonás en Nínive",
+  "pasaje": "Jonás 3–4"
+ },
+ {
+  "n": 153,
+  "bloque": "Los reyes",
+  "titulo": "Amós y Oseas: profetas del norte",
+  "pasaje": "Amós 1–9; Oseas 1–3; 2 Reyes 13–15"
+ },
+ {
+  "n": 154,
+  "bloque": "Los reyes",
+  "titulo": "La caída de Samaria",
+  "pasaje": "2 Reyes 17"
+ },
+ {
+  "n": 155,
+  "bloque": "Los reyes",
+  "titulo": "Isaías ve la gloria de Dios",
+  "pasaje": "Isaías 6",
+  "datos": "Uzías, Jotam y Acaz, reyes de Judá (2 Reyes 15–16; 2 Crónicas 26–28)"
+ },
+ {
+  "n": 156,
+  "bloque": "Los reyes",
+  "titulo": "Ezequías y el ejército de Asiria",
+  "pasaje": "2 Reyes 18–19; Isaías 36–37",
+  "datos": "Miqueas, que profetizó en la misma época"
+ },
+ {
+  "n": 157,
+  "bloque": "Los reyes",
+  "titulo": "Ezequías enferma",
+  "pasaje": "2 Reyes 20; Isaías 38–39"
+ },
+ {
+  "n": 158,
+  "bloque": "Los reyes",
+  "titulo": "Isaías: consuelo y el Siervo sufriente",
+  "pasaje": "Isaías 40–55"
+ },
+ {
+  "n": 159,
+  "bloque": "Los reyes",
+  "titulo": "Manasés y Josías: el libro encontrado",
+  "pasaje": "2 Reyes 21–23; 2 Crónicas 33–35",
+  "datos": "Nahúm, Habacuc y Sofonías"
+ },
+ {
+  "n": 160,
+  "bloque": "Exilio y regreso",
+  "titulo": "Jeremías es llamado",
+  "pasaje": "Jeremías 1"
+ },
+ {
+  "n": 161,
+  "bloque": "Exilio y regreso",
+  "titulo": "El alfarero y el yugo de Jeremías",
+  "pasaje": "Jeremías 18–19; 27–28"
+ },
+ {
+  "n": 162,
+  "bloque": "Exilio y regreso",
+  "titulo": "Jeremías en la cisterna",
+  "pasaje": "Jeremías 36–38"
+ },
+ {
+  "n": 163,
+  "bloque": "Exilio y regreso",
+  "titulo": "La caída de Jerusalén",
+  "pasaje": "2 Reyes 24–25; Lamentaciones",
+  "datos": "Abdías, profeta contra Edom"
+ },
+ {
+  "n": 164,
+  "bloque": "Exilio y regreso",
+  "titulo": "Daniel y sus amigos en Babilonia",
+  "pasaje": "Daniel 1"
+ },
+ {
+  "n": 165,
+  "bloque": "Exilio y regreso",
+  "titulo": "El sueño de Nabucodonosor",
+  "pasaje": "Daniel 2"
+ },
+ {
+  "n": 166,
+  "bloque": "Exilio y regreso",
+  "titulo": "El horno de fuego",
+  "pasaje": "Daniel 3"
+ },
+ {
+  "n": 167,
+  "bloque": "Exilio y regreso",
+  "titulo": "El rey que perdió la razón",
+  "pasaje": "Daniel 4"
+ },
+ {
+  "n": 168,
+  "bloque": "Exilio y regreso",
+  "titulo": "La escritura en la pared",
+  "pasaje": "Daniel 5"
+ },
+ {
+  "n": 169,
+  "bloque": "Exilio y regreso",
+  "titulo": "Daniel en el foso de los leones",
+  "pasaje": "Daniel 6"
+ },
+ {
+  "n": 170,
+  "bloque": "Exilio y regreso",
+  "titulo": "Las visiones de Daniel",
+  "pasaje": "Daniel 7–12"
+ },
+ {
+  "n": 171,
+  "bloque": "Exilio y regreso",
+  "titulo": "Ezequiel y los exiliados",
+  "pasaje": "Ezequiel 1–3"
+ },
+ {
+  "n": 172,
+  "bloque": "Exilio y regreso",
+  "titulo": "El valle de los huesos secos",
+  "pasaje": "Ezequiel 37",
+  "datos": "El templo de la visión de Ezequiel (40–48)"
+ },
+ {
+  "n": 173,
+  "bloque": "Exilio y regreso",
+  "titulo": "Ciro libera a los cautivos",
+  "pasaje": "Esdras 1–3; 2 Crónicas 36:22-23"
+ },
+ {
+  "n": 174,
+  "bloque": "Exilio y regreso",
+  "titulo": "El segundo templo",
+  "pasaje": "Esdras 4–6",
+  "datos": "Hageo y Zacarías"
+ },
+ {
+  "n": 175,
+  "bloque": "Exilio y regreso",
+  "titulo": "Ester es elegida reina",
+  "pasaje": "Ester 1–2"
+ },
+ {
+  "n": 176,
+  "bloque": "Exilio y regreso",
+  "titulo": "El plan de Amán",
+  "pasaje": "Ester 3–5"
+ },
+ {
+  "n": 177,
+  "bloque": "Exilio y regreso",
+  "titulo": "Purim: el pueblo se salva",
+  "pasaje": "Ester 6–10"
+ },
+ {
+  "n": 178,
+  "bloque": "Exilio y regreso",
+  "titulo": "Esdras y la lectura de la ley",
+  "pasaje": "Esdras 7–10"
+ },
+ {
+  "n": 179,
+  "bloque": "Exilio y regreso",
+  "titulo": "Nehemías reconstruye los muros",
+  "pasaje": "Nehemías 1–6"
+ },
+ {
+  "n": 180,
+  "bloque": "Exilio y regreso",
+  "titulo": "El pueblo escucha la ley",
+  "pasaje": "Nehemías 8–13",
+  "datos": "Joel y Malaquías, últimos profetas"
+ },
+ {
+  "n": 181,
+  "bloque": "Poesía y sabiduría",
+  "titulo": "Job: un hombre justo lo pierde todo",
+  "pasaje": "Job 1–2"
+ },
+ {
+  "n": 182,
+  "bloque": "Poesía y sabiduría",
+  "titulo": "Los amigos de Job",
+  "pasaje": "Job 3–37"
+ },
+ {
+  "n": 183,
+  "bloque": "Poesía y sabiduría",
+  "titulo": "Dios responde a Job",
+  "pasaje": "Job 38–42"
+ },
+ {
+  "n": 184,
+  "bloque": "Poesía y sabiduría",
+  "titulo": "Los Salmos de David: del pastor al arrepentimiento",
+  "pasaje": "Salmos 23, 51, 91, 139"
+ },
+ {
+  "n": 185,
+  "bloque": "Poesía y sabiduría",
+  "titulo": "Los Salmos: la canción del pueblo",
+  "pasaje": "Salmos 1, 19, 121, 150"
+ },
+ {
+  "n": 186,
+  "bloque": "Poesía y sabiduría",
+  "titulo": "Proverbios: la sabiduría de Salomón",
+  "pasaje": "Proverbios"
+ },
+ {
+  "n": 187,
+  "bloque": "Poesía y sabiduría",
+  "titulo": "Eclesiastés: vanidad de vanidades",
+  "pasaje": "Eclesiastés"
+ },
+ {
+  "n": 188,
+  "bloque": "Poesía y sabiduría",
+  "titulo": "El Cantar de los Cantares",
+  "pasaje": "Cantares"
+ },
+ {
+  "n": 189,
+  "bloque": "Poesía y sabiduría",
+  "titulo": "Los cuatrocientos años de silencio",
+  "pasaje": "Contexto histórico (no bíblico)",
+  "datos": "Persas, Alejandro Magno, Macabeos y Roma; marcar claramente que es contexto histórico"
+ },
+ {
+  "n": 190,
+  "bloque": "Vida de Jesús",
+  "titulo": "El ángel anuncia a Zacarías",
+  "pasaje": "Lucas 1:5-25"
+ },
+ {
+  "n": 191,
+  "bloque": "Vida de Jesús",
+  "titulo": "María y el ángel Gabriel",
+  "pasaje": "Lucas 1:26-56"
+ },
+ {
+  "n": 192,
+  "bloque": "Vida de Jesús",
+  "titulo": "Nace Juan el Bautista",
+  "pasaje": "Lucas 1:57-80"
+ },
+ {
+  "n": 193,
+  "bloque": "Vida de Jesús",
+  "titulo": "José y el sueño del ángel",
+  "pasaje": "Mateo 1:18-25",
+  "datos": "Genealogías de Jesús (Mateo 1:1-17; Lucas 3:23-38)"
+ },
+ {
+  "n": 194,
+  "bloque": "Vida de Jesús",
+  "titulo": "El nacimiento en Belén",
+  "pasaje": "Lucas 2:1-20"
+ },
+ {
+  "n": 195,
+  "bloque": "Vida de Jesús",
+  "titulo": "Simeón y Ana en el templo",
+  "pasaje": "Lucas 2:21-38"
+ },
+ {
+  "n": 196,
+  "bloque": "Vida de Jesús",
+  "titulo": "Los magos de Oriente",
+  "pasaje": "Mateo 2:1-12"
+ },
+ {
+  "n": 197,
+  "bloque": "Vida de Jesús",
+  "titulo": "La huida a Egipto",
+  "pasaje": "Mateo 2:13-23"
+ },
+ {
+  "n": 198,
+  "bloque": "Vida de Jesús",
+  "titulo": "Jesús a los doce años en el templo",
+  "pasaje": "Lucas 2:41-52"
+ },
+ {
+  "n": 199,
+  "bloque": "Vida de Jesús",
+  "titulo": "Juan el Bautista prepara el camino",
+  "pasaje": "Mateo 3:1-12",
+  "datos": "Paralelos: Marcos 1:1-8; Lucas 3:1-20; Juan 1:19-28"
+ },
+ {
+  "n": 200,
+  "bloque": "Vida de Jesús",
+  "titulo": "El bautismo de Jesús",
+  "pasaje": "Mateo 3:13-17",
+  "datos": "Paralelos: Marcos 1:9-11; Lucas 3:21-22"
+ },
+ {
+  "n": 201,
+  "bloque": "Vida de Jesús",
+  "titulo": "Las tentaciones en el desierto",
+  "pasaje": "Mateo 4:1-11",
+  "datos": "Paralelos: Marcos 1:12-13; Lucas 4:1-13"
+ },
+ {
+  "n": 202,
+  "bloque": "Vida de Jesús",
+  "titulo": "Los primeros discípulos",
+  "pasaje": "Juan 1:35-51"
+ },
+ {
+  "n": 203,
+  "bloque": "Vida de Jesús",
+  "titulo": "El agua convertida en vino en Caná",
+  "pasaje": "Juan 2:1-12"
+ },
+ {
+  "n": 204,
+  "bloque": "Vida de Jesús",
+  "titulo": "Jesús limpia el templo",
+  "pasaje": "Juan 2:13-25"
+ },
+ {
+  "n": 205,
+  "bloque": "Vida de Jesús",
+  "titulo": "Nicodemo, de noche",
+  "pasaje": "Juan 3"
+ },
+ {
+  "n": 206,
+  "bloque": "Vida de Jesús",
+  "titulo": "La mujer samaritana",
+  "pasaje": "Juan 4:1-42",
+  "datos": "El hijo del oficial real, sanado en Caná (Juan 4:46-54)"
+ },
+ {
+  "n": 207,
+  "bloque": "Vida de Jesús",
+  "titulo": "Rechazado en Nazaret",
+  "pasaje": "Lucas 4:16-30"
+ },
+ {
+  "n": 208,
+  "bloque": "Vida de Jesús",
+  "titulo": "La pesca milagrosa",
+  "pasaje": "Lucas 5:1-11",
+  "datos": "Paralelos: Mateo 4:18-22; Marcos 1:16-20"
+ },
+ {
+  "n": 209,
+  "bloque": "Vida de Jesús",
+  "titulo": "El paralítico que bajaron por el techo",
+  "pasaje": "Marcos 2:1-12",
+  "datos": "Sanidades en Capernaúm: la suegra de Pedro y el leproso (Marcos 1:29-45)"
+ },
+ {
+  "n": 210,
+  "bloque": "Vida de Jesús",
+  "titulo": "Mateo, el cobrador de impuestos",
+  "pasaje": "Mateo 9:9-13",
+  "datos": "Paralelos: Marcos 2:13-17; Lucas 5:27-32"
+ },
+ {
+  "n": 211,
+  "bloque": "Vida de Jesús",
+  "titulo": "Los doce apóstoles",
+  "pasaje": "Lucas 6:12-16",
+  "datos": "Paralelos: Mateo 10:1-4; Marcos 3:13-19"
+ },
+ {
+  "n": 212,
+  "bloque": "Vida de Jesús",
+  "titulo": "El Sermón del Monte: las bienaventuranzas",
+  "pasaje": "Mateo 5"
+ },
+ {
+  "n": 213,
+  "bloque": "Vida de Jesús",
+  "titulo": "El Padrenuestro y las aves del cielo",
+  "pasaje": "Mateo 6"
+ },
+ {
+  "n": 214,
+  "bloque": "Vida de Jesús",
+  "titulo": "La casa sobre la roca",
+  "pasaje": "Mateo 7"
+ },
+ {
+  "n": 215,
+  "bloque": "Vida de Jesús",
+  "titulo": "El siervo del centurión",
+  "pasaje": "Mateo 8:5-13",
+  "datos": "Paralelo: Lucas 7:1-10"
+ },
+ {
+  "n": 216,
+  "bloque": "Vida de Jesús",
+  "titulo": "El hijo de la viuda de Naín",
+  "pasaje": "Lucas 7:11-17"
+ },
+ {
+  "n": 217,
+  "bloque": "Vida de Jesús",
+  "titulo": "La mujer que ungió los pies de Jesús",
+  "pasaje": "Lucas 7:36-50"
+ },
+ {
+  "n": 218,
+  "bloque": "Vida de Jesús",
+  "titulo": "La parábola del sembrador",
+  "pasaje": "Mateo 13:1-23",
+  "datos": "Otras parábolas del reino: la semilla de mostaza, el tesoro y la perla (Mateo 13:24-52; Marcos 4)"
+ },
+ {
+  "n": 219,
+  "bloque": "Vida de Jesús",
+  "titulo": "Jesús calma la tormenta",
+  "pasaje": "Marcos 4:35-41",
+  "datos": "Paralelos: Mateo 8:23-27; Lucas 8:22-25"
+ },
+ {
+  "n": 220,
+  "bloque": "Vida de Jesús",
+  "titulo": "El endemoniado de Gadara",
+  "pasaje": "Marcos 5:1-20"
+ },
+ {
+  "n": 221,
+  "bloque": "Vida de Jesús",
+  "titulo": "La hija de Jairo y la mujer del flujo de sangre",
+  "pasaje": "Marcos 5:21-43"
+ },
+ {
+  "n": 222,
+  "bloque": "Vida de Jesús",
+  "titulo": "La muerte de Juan el Bautista",
+  "pasaje": "Marcos 6:14-29",
+  "datos": "Paralelo: Mateo 14:1-12"
+ },
+ {
+  "n": 223,
+  "bloque": "Vida de Jesús",
+  "titulo": "Cinco panes y dos peces",
+  "pasaje": "Juan 6:1-15",
+  "datos": "Paralelos: Mateo 14:13-21; Marcos 6:30-44; Lucas 9:10-17"
+ },
+ {
+  "n": 224,
+  "bloque": "Vida de Jesús",
+  "titulo": "Jesús camina sobre el agua",
+  "pasaje": "Mateo 14:22-33"
+ },
+ {
+  "n": 225,
+  "bloque": "Vida de Jesús",
+  "titulo": "Yo soy el pan de vida",
+  "pasaje": "Juan 6:22-71"
+ },
+ {
+  "n": 226,
+  "bloque": "Vida de Jesús",
+  "titulo": "Pedro confiesa quién es Jesús",
+  "pasaje": "Mateo 16:13-28",
+  "datos": "Paralelos: Marcos 8:27-9:1; Lucas 9:18-27"
+ },
+ {
+  "n": 227,
+  "bloque": "Vida de Jesús",
+  "titulo": "La transfiguración",
+  "pasaje": "Mateo 17:1-13",
+  "datos": "Paralelos: Marcos 9:2-13; Lucas 9:28-36"
+ },
+ {
+  "n": 228,
+  "bloque": "Vida de Jesús",
+  "titulo": "El buen samaritano",
+  "pasaje": "Lucas 10:25-37"
+ },
+ {
+  "n": 229,
+  "bloque": "Vida de Jesús",
+  "titulo": "Marta y María",
+  "pasaje": "Lucas 10:38-42"
+ },
+ {
+  "n": 230,
+  "bloque": "Vida de Jesús",
+  "titulo": "La oveja perdida y la moneda perdida",
+  "pasaje": "Lucas 15:1-10"
+ },
+ {
+  "n": 231,
+  "bloque": "Vida de Jesús",
+  "titulo": "El hijo pródigo",
+  "pasaje": "Lucas 15:11-32"
+ },
+ {
+  "n": 232,
+  "bloque": "Vida de Jesús",
+  "titulo": "El ciego de nacimiento",
+  "pasaje": "Juan 9"
+ },
+ {
+  "n": 233,
+  "bloque": "Vida de Jesús",
+  "titulo": "El buen pastor",
+  "pasaje": "Juan 10"
+ },
+ {
+  "n": 234,
+  "bloque": "Vida de Jesús",
+  "titulo": "La resurrección de Lázaro",
+  "pasaje": "Juan 11"
+ },
+ {
+  "n": 235,
+  "bloque": "Vida de Jesús",
+  "titulo": "El joven rico",
+  "pasaje": "Mateo 19:16-30",
+  "datos": "Paralelos: Marcos 10:17-31; Lucas 18:18-30"
+ },
+ {
+  "n": 236,
+  "bloque": "Vida de Jesús",
+  "titulo": "Zaqueo, el cobrador subido al árbol",
+  "pasaje": "Lucas 19:1-10",
+  "datos": "El ciego Bartimeo (Marcos 10:46-52); los diez leprosos (Lucas 17:11-19)"
+ },
+ {
+  "n": 237,
+  "bloque": "Vida de Jesús",
+  "titulo": "La entrada triunfal en Jerusalén",
+  "pasaje": "Mateo 21:1-11",
+  "datos": "Paralelos: Marcos 11:1-11; Lucas 19:28-44; Juan 12:12-19"
+ },
+ {
+  "n": 238,
+  "bloque": "Vida de Jesús",
+  "titulo": "Las últimas enseñanzas en el templo",
+  "pasaje": "Mateo 21:12–25",
+  "datos": "La viuda y sus dos monedas; parábolas de los talentos y las diez vírgenes; el mayor mandamiento; la higuera sin frutos"
+ },
+ {
+  "n": 239,
+  "bloque": "Vida de Jesús",
+  "titulo": "La unción en Betania y el pacto de Judas",
+  "pasaje": "Mateo 26:1-16",
+  "datos": "Paralelos: Marcos 14:1-11; Juan 12:1-8"
+ },
+ {
+  "n": 240,
+  "bloque": "Vida de Jesús",
+  "titulo": "La última cena",
+  "pasaje": "Lucas 22:7-38",
+  "datos": "Paralelos: Mateo 26:17-30; Marcos 14:12-26; el lavatorio de pies (Juan 13)"
+ },
+ {
+  "n": 241,
+  "bloque": "Vida de Jesús",
+  "titulo": "Las palabras de despedida",
+  "pasaje": "Juan 14–17"
+ },
+ {
+  "n": 242,
+  "bloque": "Vida de Jesús",
+  "titulo": "Getsemaní: la oración y el arresto",
+  "pasaje": "Mateo 26:36-56",
+  "datos": "Paralelos: Marcos 14:32-52; Lucas 22:39-53; Juan 18:1-12"
+ },
+ {
+  "n": 243,
+  "bloque": "Vida de Jesús",
+  "titulo": "Jesús ante el Sanedrín y la negación de Pedro",
+  "pasaje": "Mateo 26:57-75",
+  "datos": "Paralelos: Marcos 14:53-72; Lucas 22:54-71; Juan 18:13-27"
+ },
+ {
+  "n": 244,
+  "bloque": "Vida de Jesús",
+  "titulo": "Jesús ante Pilato y Herodes",
+  "pasaje": "Juan 18:28–19:16",
+  "datos": "Paralelos: Mateo 27:1-26; Marcos 15:1-15; Lucas 23:1-25; muerte de Judas (Mateo 27:3-10)"
+ },
+ {
+  "n": 245,
+  "bloque": "Vida de Jesús",
+  "titulo": "La crucifixión",
+  "pasaje": "Lucas 23:26-43",
+  "datos": "Paralelos: Mateo 27:27-44; Marcos 15:16-32; Juan 19:17-27"
+ },
+ {
+  "n": 246,
+  "bloque": "Vida de Jesús",
+  "titulo": "La muerte y la sepultura de Jesús",
+  "pasaje": "Mateo 27:45-66",
+  "datos": "Paralelos: Marcos 15:33-47; Lucas 23:44-56; Juan 19:28-42"
+ },
+ {
+  "n": 247,
+  "bloque": "Vida de Jesús",
+  "titulo": "La tumba vacía",
+  "pasaje": "Juan 20:1-18",
+  "datos": "Paralelos: Mateo 28:1-15; Marcos 16:1-8; Lucas 24:1-12"
+ },
+ {
+  "n": 248,
+  "bloque": "Vida de Jesús",
+  "titulo": "El camino a Emaús",
+  "pasaje": "Lucas 24:13-35"
+ },
+ {
+  "n": 249,
+  "bloque": "Vida de Jesús",
+  "titulo": "Tomás y sus dudas",
+  "pasaje": "Juan 20:19-31"
+ },
+ {
+  "n": 250,
+  "bloque": "Vida de Jesús",
+  "titulo": "Desayuno junto al lago: Pedro restaurado",
+  "pasaje": "Juan 21"
+ },
+ {
+  "n": 251,
+  "bloque": "Vida de Jesús",
+  "titulo": "La gran comisión y la ascensión",
+  "pasaje": "Mateo 28:16-20; Hechos 1:1-11"
+ },
+ {
+  "n": 252,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Pentecostés",
+  "pasaje": "Hechos 1:12–2"
+ },
+ {
+  "n": 253,
+  "bloque": "La iglesia primitiva",
+  "titulo": "El cojo de la puerta Hermosa",
+  "pasaje": "Hechos 3–4"
+ },
+ {
+  "n": 254,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Ananías y Safira",
+  "pasaje": "Hechos 5"
+ },
+ {
+  "n": 255,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Esteban, el primer mártir",
+  "pasaje": "Hechos 6–7"
+ },
+ {
+  "n": 256,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Felipe y el etíope",
+  "pasaje": "Hechos 8"
+ },
+ {
+  "n": 257,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Saulo camino a Damasco",
+  "pasaje": "Hechos 9:1-31"
+ },
+ {
+  "n": 258,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Pedro y Cornelio",
+  "pasaje": "Hechos 9:32–11"
+ },
+ {
+  "n": 259,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Pedro escapa de la cárcel",
+  "pasaje": "Hechos 12"
+ },
+ {
+  "n": 260,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Primer viaje: Bernabé y Pablo",
+  "pasaje": "Hechos 13–14",
+  "datos": "Carta relacionada: Gálatas"
+ },
+ {
+  "n": 261,
+  "bloque": "La iglesia primitiva",
+  "titulo": "El concilio de Jerusalén",
+  "pasaje": "Hechos 15"
+ },
+ {
+  "n": 262,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Filipos: el carcelero y el terremoto",
+  "pasaje": "Hechos 16"
+ },
+ {
+  "n": 263,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Tesalónica, Berea y Atenas",
+  "pasaje": "Hechos 17",
+  "datos": "Cartas relacionadas: 1 y 2 Tesalonicenses"
+ },
+ {
+  "n": 264,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Pablo en Corinto",
+  "pasaje": "Hechos 18"
+ },
+ {
+  "n": 265,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Tres años en Éfeso",
+  "pasaje": "Hechos 19",
+  "datos": "Carta relacionada: 2 Corintios"
+ },
+ {
+  "n": 266,
+  "bloque": "La iglesia primitiva",
+  "titulo": "La despedida de Éfeso",
+  "pasaje": "Hechos 20–21:16"
+ },
+ {
+  "n": 267,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Pablo arrestado en Jerusalén",
+  "pasaje": "Hechos 21:17–23"
+ },
+ {
+  "n": 268,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Pablo ante Félix, Festo y Agripa",
+  "pasaje": "Hechos 24–26"
+ },
+ {
+  "n": 269,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Naufragio y llegada a Roma",
+  "pasaje": "Hechos 27–28",
+  "datos": "Cartas escritas desde la cárcel: Colosenses y Filemón"
+ },
+ {
+  "n": 270,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Romanos: la carta que explica todo",
+  "pasaje": "Romanos"
+ },
+ {
+  "n": 271,
+  "bloque": "La iglesia primitiva",
+  "titulo": "1 Corintios: el amor",
+  "pasaje": "1 Corintios 13, 15"
+ },
+ {
+  "n": 272,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Efesios: la armadura de Dios",
+  "pasaje": "Efesios"
+ },
+ {
+  "n": 273,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Filipenses: alegría desde la cárcel",
+  "pasaje": "Filipenses"
+ },
+ {
+  "n": 274,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Timoteo y Tito: las últimas cartas de Pablo",
+  "pasaje": "1-2 Timoteo; Tito"
+ },
+ {
+  "n": 275,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Hebreos: mejor que todo lo anterior",
+  "pasaje": "Hebreos"
+ },
+ {
+  "n": 276,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Santiago: la fe que actúa",
+  "pasaje": "Santiago"
+ },
+ {
+  "n": 277,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Pedro: cartas a los que sufren",
+  "pasaje": "1-2 Pedro"
+ },
+ {
+  "n": 278,
+  "bloque": "La iglesia primitiva",
+  "titulo": "Juan: la carta del amor",
+  "pasaje": "1-3 Juan; Judas"
+ },
+ {
+  "n": 279,
+  "bloque": "Apocalipsis",
+  "titulo": "Juan en Patmos y las siete iglesias",
+  "pasaje": "Apocalipsis 1–3"
+ },
+ {
+  "n": 280,
+  "bloque": "Apocalipsis",
+  "titulo": "El trono en el cielo y el libro sellado",
+  "pasaje": "Apocalipsis 4–5"
+ },
+ {
+  "n": 281,
+  "bloque": "Apocalipsis",
+  "titulo": "Los siete sellos",
+  "pasaje": "Apocalipsis 6–7"
+ },
+ {
+  "n": 282,
+  "bloque": "Apocalipsis",
+  "titulo": "Las siete trompetas",
+  "pasaje": "Apocalipsis 8–11"
+ },
+ {
+  "n": 283,
+  "bloque": "Apocalipsis",
+  "titulo": "La mujer, el dragón y las bestias",
+  "pasaje": "Apocalipsis 12–14"
+ },
+ {
+  "n": 284,
+  "bloque": "Apocalipsis",
+  "titulo": "Las copas y la caída de Babilonia",
+  "pasaje": "Apocalipsis 15–18"
+ },
+ {
+  "n": 285,
+  "bloque": "Apocalipsis",
+  "titulo": "El jinete del caballo blanco y el juicio final",
+  "pasaje": "Apocalipsis 19–20"
+ },
+ {
+  "n": 286,
+  "bloque": "Apocalipsis",
+  "titulo": "Cielo nuevo y tierra nueva",
+  "pasaje": "Apocalipsis 21–22"
+ }
+]

@@ -1,0 +1,2051 @@
+[
+ {
+  "nombre": "En el principio: la creación",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 1,
+  "pasaje": "Génesis 1:1–2:3"
+ },
+ {
+  "nombre": "El huerto del Edén: Adán y Eva",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 2,
+  "pasaje": "Génesis 2:4-25"
+ },
+ {
+  "nombre": "La serpiente y la caída",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 3,
+  "pasaje": "Génesis 3"
+ },
+ {
+  "nombre": "Caín y Abel",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 4,
+  "pasaje": "Génesis 4:1-16"
+ },
+ {
+  "nombre": "De Caín a Set: las primeras generaciones",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 5,
+  "pasaje": "Génesis 4:17–5:32"
+ },
+ {
+  "nombre": "Noé y el mundo antes del diluvio",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 6,
+  "pasaje": "Génesis 6:1-22"
+ },
+ {
+  "nombre": "El diluvio",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 7,
+  "pasaje": "Génesis 7–8"
+ },
+ {
+  "nombre": "El arco iris: el pacto con Noé",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 8,
+  "pasaje": "Génesis 9"
+ },
+ {
+  "nombre": "Las naciones después del diluvio",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 9,
+  "pasaje": "Génesis 10"
+ },
+ {
+  "nombre": "La torre de Babel",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 10,
+  "pasaje": "Génesis 11:1-9"
+ },
+ {
+  "nombre": "De Sem a Taré: el camino hacia Abram",
+  "origen": "Los comienzos",
+  "fecha": "",
+  "n": 11,
+  "pasaje": "Génesis 11:10-32"
+ },
+ {
+  "nombre": "El llamado de Abram",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 12,
+  "pasaje": "Génesis 12"
+ },
+ {
+  "nombre": "Abram y Lot se separan",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 13,
+  "pasaje": "Génesis 13"
+ },
+ {
+  "nombre": "Abram rescata a Lot y conoce a Melquisedec",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 14,
+  "pasaje": "Génesis 14"
+ },
+ {
+  "nombre": "El pacto de las estrellas",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 15,
+  "pasaje": "Génesis 15"
+ },
+ {
+  "nombre": "Agar e Ismael",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 16,
+  "pasaje": "Génesis 16"
+ },
+ {
+  "nombre": "Abram se convierte en Abraham",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 17,
+  "pasaje": "Génesis 17"
+ },
+ {
+  "nombre": "Tres visitantes en la tienda de Abraham",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 18,
+  "pasaje": "Génesis 18"
+ },
+ {
+  "nombre": "Sodoma y Gomorra",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 19,
+  "pasaje": "Génesis 19"
+ },
+ {
+  "nombre": "Abraham y Abimelec",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 20,
+  "pasaje": "Génesis 20"
+ },
+ {
+  "nombre": "Nace Isaac",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 21,
+  "pasaje": "Génesis 21"
+ },
+ {
+  "nombre": "El sacrificio de Isaac",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 22,
+  "pasaje": "Génesis 22"
+ },
+ {
+  "nombre": "Muere Sara",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 23,
+  "pasaje": "Génesis 23"
+ },
+ {
+  "nombre": "Una esposa para Isaac: Rebeca",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 24,
+  "pasaje": "Génesis 24"
+ },
+ {
+  "nombre": "Esaú y Jacob: los mellizos",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 25,
+  "pasaje": "Génesis 25"
+ },
+ {
+  "nombre": "Isaac en Gerar y los pozos",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 26,
+  "pasaje": "Génesis 26"
+ },
+ {
+  "nombre": "Jacob roba la bendición",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 27,
+  "pasaje": "Génesis 27"
+ },
+ {
+  "nombre": "El sueño de la escalera en Betel",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 28,
+  "pasaje": "Génesis 28"
+ },
+ {
+  "nombre": "Jacob con Labán: Raquel y Lea",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 29,
+  "pasaje": "Génesis 29"
+ },
+ {
+  "nombre": "Los hijos de Jacob y sus rebaños",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 30,
+  "pasaje": "Génesis 30–31"
+ },
+ {
+  "nombre": "Jacob lucha con el ángel",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 31,
+  "pasaje": "Génesis 32"
+ },
+ {
+  "nombre": "Jacob y Esaú se reencuentran",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 32,
+  "pasaje": "Génesis 33"
+ },
+ {
+  "nombre": "Dina y Siquem",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 33,
+  "pasaje": "Génesis 34–35"
+ },
+ {
+  "nombre": "José, el soñador, y sus hermanos",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 34,
+  "pasaje": "Génesis 37"
+ },
+ {
+  "nombre": "Judá y Tamar",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 35,
+  "pasaje": "Génesis 38"
+ },
+ {
+  "nombre": "José en casa de Potifar",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 36,
+  "pasaje": "Génesis 39"
+ },
+ {
+  "nombre": "José en la cárcel: copero y panadero",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 37,
+  "pasaje": "Génesis 40"
+ },
+ {
+  "nombre": "José ante el faraón",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 38,
+  "pasaje": "Génesis 41"
+ },
+ {
+  "nombre": "Los hermanos viajan a Egipto",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 39,
+  "pasaje": "Génesis 42–43"
+ },
+ {
+  "nombre": "La copa de plata",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 40,
+  "pasaje": "Génesis 44"
+ },
+ {
+  "nombre": "José se da a conocer",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 41,
+  "pasaje": "Génesis 45"
+ },
+ {
+  "nombre": "Jacob baja a Egipto",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 42,
+  "pasaje": "Génesis 46–47"
+ },
+ {
+  "nombre": "Las bendiciones de Jacob",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 43,
+  "pasaje": "Génesis 48–49"
+ },
+ {
+  "nombre": "La muerte de Jacob y de José",
+  "origen": "Los patriarcas",
+  "fecha": "",
+  "n": 44,
+  "pasaje": "Génesis 50"
+ },
+ {
+  "nombre": "Esclavos en Egipto",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 45,
+  "pasaje": "Éxodo 1"
+ },
+ {
+  "nombre": "El niño en la canasta: nace Moisés",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 46,
+  "pasaje": "Éxodo 2"
+ },
+ {
+  "nombre": "La zarza ardiente",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 47,
+  "pasaje": "Éxodo 3–4"
+ },
+ {
+  "nombre": "Moisés ante el faraón",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 48,
+  "pasaje": "Éxodo 5–6"
+ },
+ {
+  "nombre": "Las primeras plagas: sangre, ranas, piojos y moscas",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 49,
+  "pasaje": "Éxodo 7–8"
+ },
+ {
+  "nombre": "Las plagas del ganado, las úlceras y el granizo",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 50,
+  "pasaje": "Éxodo 9"
+ },
+ {
+  "nombre": "Langostas y tres días de oscuridad",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 51,
+  "pasaje": "Éxodo 10"
+ },
+ {
+  "nombre": "La Pascua y la última plaga",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 52,
+  "pasaje": "Éxodo 11–12:30"
+ },
+ {
+  "nombre": "La salida de Egipto",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 53,
+  "pasaje": "Éxodo 12:31–13:22"
+ },
+ {
+  "nombre": "El cruce del mar Rojo",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 54,
+  "pasaje": "Éxodo 14"
+ },
+ {
+  "nombre": "El cántico de Moisés y las aguas amargas",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 55,
+  "pasaje": "Éxodo 15"
+ },
+ {
+  "nombre": "El maná y las codornices",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 56,
+  "pasaje": "Éxodo 16"
+ },
+ {
+  "nombre": "Agua de la roca y la batalla contra Amalec",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 57,
+  "pasaje": "Éxodo 17"
+ },
+ {
+  "nombre": "El consejo de Jetro",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 58,
+  "pasaje": "Éxodo 18"
+ },
+ {
+  "nombre": "Frente al monte Sinaí",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 59,
+  "pasaje": "Éxodo 19"
+ },
+ {
+  "nombre": "Los Diez Mandamientos",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 60,
+  "pasaje": "Éxodo 20"
+ },
+ {
+  "nombre": "Las leyes para vivir en comunidad",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 61,
+  "pasaje": "Éxodo 21–23"
+ },
+ {
+  "nombre": "El pacto en el monte",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 62,
+  "pasaje": "Éxodo 24"
+ },
+ {
+  "nombre": "Las instrucciones para el tabernáculo",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 63,
+  "pasaje": "Éxodo 25–31"
+ },
+ {
+  "nombre": "El becerro de oro",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 64,
+  "pasaje": "Éxodo 32"
+ },
+ {
+  "nombre": "Moisés pide ver la gloria de Dios",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 65,
+  "pasaje": "Éxodo 33–34"
+ },
+ {
+  "nombre": "Se levanta el tabernáculo",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 66,
+  "pasaje": "Éxodo 35–40"
+ },
+ {
+  "nombre": "Aarón y sus hijos: los sacerdotes",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 67,
+  "pasaje": "Levítico 8–10"
+ },
+ {
+  "nombre": "El Día de la Expiación",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 68,
+  "pasaje": "Levítico 16"
+ },
+ {
+  "nombre": "Las fiestas de Israel y el año del jubileo",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 69,
+  "pasaje": "Levítico 23, 25"
+ },
+ {
+  "nombre": "El censo y el orden del campamento",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 70,
+  "pasaje": "Números 1–4"
+ },
+ {
+  "nombre": "La bendición sacerdotal y las ofrendas de los jefes",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 71,
+  "pasaje": "Números 6–7"
+ },
+ {
+  "nombre": "Quejas en el desierto: codornices y Miriam",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 72,
+  "pasaje": "Números 11–12"
+ },
+ {
+  "nombre": "Los doce espías",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 73,
+  "pasaje": "Números 13–14"
+ },
+ {
+  "nombre": "La rebelión de Coré",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 74,
+  "pasaje": "Números 16–17"
+ },
+ {
+  "nombre": "Moisés golpea la roca",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 75,
+  "pasaje": "Números 20"
+ },
+ {
+  "nombre": "La serpiente de bronce",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 76,
+  "pasaje": "Números 21"
+ },
+ {
+  "nombre": "Balaam y la burra",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 77,
+  "pasaje": "Números 22–24"
+ },
+ {
+  "nombre": "Josué es elegido sucesor de Moisés",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 78,
+  "pasaje": "Números 27"
+ },
+ {
+  "nombre": "Moisés recuerda el camino",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 79,
+  "pasaje": "Deuteronomio 1–4"
+ },
+ {
+  "nombre": "Escucha, Israel: el Shemá",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 80,
+  "pasaje": "Deuteronomio 5–6"
+ },
+ {
+  "nombre": "Bendición o maldición: elige la vida",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 81,
+  "pasaje": "Deuteronomio 27–30"
+ },
+ {
+  "nombre": "Las últimas palabras de Moisés",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 82,
+  "pasaje": "Deuteronomio 31–33"
+ },
+ {
+  "nombre": "La muerte de Moisés en el monte Nebo",
+  "origen": "Éxodo y el desierto",
+  "fecha": "",
+  "n": 83,
+  "pasaje": "Deuteronomio 34"
+ },
+ {
+  "nombre": "Rahab y los espías",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 84,
+  "pasaje": "Josué 1–2"
+ },
+ {
+  "nombre": "El cruce del Jordán",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 85,
+  "pasaje": "Josué 3–4"
+ },
+ {
+  "nombre": "Los muros de Jericó",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 86,
+  "pasaje": "Josué 5–6"
+ },
+ {
+  "nombre": "Acán y la derrota en Hai",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 87,
+  "pasaje": "Josué 7–8"
+ },
+ {
+  "nombre": "El sol se detiene en Gabaón",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 88,
+  "pasaje": "Josué 9–10"
+ },
+ {
+  "nombre": "El reparto de la tierra y la montaña de Caleb",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 89,
+  "pasaje": "Josué 11–14"
+ },
+ {
+  "nombre": "La despedida de Josué: elegid hoy",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 90,
+  "pasaje": "Josué 23–24"
+ },
+ {
+  "nombre": "Otoniel y Aod: los primeros jueces",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 91,
+  "pasaje": "Jueces 1–3"
+ },
+ {
+  "nombre": "Débora, Barac y Jael",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 92,
+  "pasaje": "Jueces 4–5"
+ },
+ {
+  "nombre": "El llamado de Gedeón",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 93,
+  "pasaje": "Jueces 6"
+ },
+ {
+  "nombre": "Los trescientos de Gedeón",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 94,
+  "pasaje": "Jueces 7–8"
+ },
+ {
+  "nombre": "Abimelec, el rey que mató a sus hermanos",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 95,
+  "pasaje": "Jueces 9"
+ },
+ {
+  "nombre": "Jefté y su promesa",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 96,
+  "pasaje": "Jueces 10–12"
+ },
+ {
+  "nombre": "El nacimiento de Sansón",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 97,
+  "pasaje": "Jueces 13"
+ },
+ {
+  "nombre": "Sansón, el león y las zorras",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 98,
+  "pasaje": "Jueces 14–15"
+ },
+ {
+  "nombre": "Sansón y Dalila",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 99,
+  "pasaje": "Jueces 16"
+ },
+ {
+  "nombre": "Los últimos días de los jueces",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 100,
+  "pasaje": "Jueces 17–21"
+ },
+ {
+  "nombre": "Noemí y Rut: el camino de regreso",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 101,
+  "pasaje": "Rut 1"
+ },
+ {
+  "nombre": "Rut en el campo de Booz",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 102,
+  "pasaje": "Rut 2–3"
+ },
+ {
+  "nombre": "Booz redime a Rut",
+  "origen": "La conquista y los jueces",
+  "fecha": "",
+  "n": 103,
+  "pasaje": "Rut 4"
+ },
+ {
+  "nombre": "Ana y su oración",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 104,
+  "pasaje": "1 Samuel 1–2:11"
+ },
+ {
+  "nombre": "Samuel oye la voz de Dios",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 105,
+  "pasaje": "1 Samuel 2:12–3",
+  "datos": "Eli y la caída de su casa"
+ },
+ {
+  "nombre": "El arca capturada por los filisteos",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 106,
+  "pasaje": "1 Samuel 4–7"
+ },
+ {
+  "nombre": "Israel pide un rey",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 107,
+  "pasaje": "1 Samuel 8"
+ },
+ {
+  "nombre": "Saúl, el rey que buscaba burras",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 108,
+  "pasaje": "1 Samuel 9–10"
+ },
+ {
+  "nombre": "Saúl vence y comete su primer error",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 109,
+  "pasaje": "1 Samuel 11–13"
+ },
+ {
+  "nombre": "Jonatán y la batalla de Micmas",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 110,
+  "pasaje": "1 Samuel 14"
+ },
+ {
+  "nombre": "Dios rechaza a Saúl",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 111,
+  "pasaje": "1 Samuel 15"
+ },
+ {
+  "nombre": "Samuel unge a David",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 112,
+  "pasaje": "1 Samuel 16:1-13"
+ },
+ {
+  "nombre": "David toca el arpa para Saúl",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 113,
+  "pasaje": "1 Samuel 16:14-23"
+ },
+ {
+  "nombre": "David y Goliat",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 114,
+  "pasaje": "1 Samuel 17"
+ },
+ {
+  "nombre": "Jonatán y David: una amistad",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 115,
+  "pasaje": "1 Samuel 18–20"
+ },
+ {
+  "nombre": "David huye de Saúl",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 116,
+  "pasaje": "1 Samuel 21–22"
+ },
+ {
+  "nombre": "David perdona a Saúl en la cueva",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 117,
+  "pasaje": "1 Samuel 23–24"
+ },
+ {
+  "nombre": "Abigail, Nabal y David",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 118,
+  "pasaje": "1 Samuel 25"
+ },
+ {
+  "nombre": "David perdona a Saúl otra vez",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 119,
+  "pasaje": "1 Samuel 26–27"
+ },
+ {
+  "nombre": "La noche de Endor",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 120,
+  "pasaje": "1 Samuel 28"
+ },
+ {
+  "nombre": "Muerte de Saúl y Jonatán",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 121,
+  "pasaje": "1 Samuel 29–31; 2 Samuel 1"
+ },
+ {
+  "nombre": "David, rey de Judá y de Israel",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 122,
+  "pasaje": "2 Samuel 2–5",
+  "datos": "Guerra entre las casas de Saúl y de David; Abner y Joab; lista de los valientes de David (1 Crónicas 11–12)"
+ },
+ {
+  "nombre": "El arca llega a Jerusalén",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 123,
+  "pasaje": "2 Samuel 6"
+ },
+ {
+  "nombre": "El pacto con David",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 124,
+  "pasaje": "2 Samuel 7",
+  "datos": "Victorias militares de David (2 Samuel 8, 10)"
+ },
+ {
+  "nombre": "David y Mefiboset",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 125,
+  "pasaje": "2 Samuel 9"
+ },
+ {
+  "nombre": "David y Betsabé",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 126,
+  "pasaje": "2 Samuel 11"
+ },
+ {
+  "nombre": "Natán confronta a David",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 127,
+  "pasaje": "2 Samuel 12"
+ },
+ {
+  "nombre": "Amnón y Tamar",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 128,
+  "pasaje": "2 Samuel 13"
+ },
+ {
+  "nombre": "Absalón se rebela",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 129,
+  "pasaje": "2 Samuel 14–15"
+ },
+ {
+  "nombre": "David huye de Jerusalén",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 130,
+  "pasaje": "2 Samuel 16–17"
+ },
+ {
+  "nombre": "La muerte de Absalón",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 131,
+  "pasaje": "2 Samuel 18–19"
+ },
+ {
+  "nombre": "Los últimos años de David",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 132,
+  "pasaje": "2 Samuel 21–24",
+  "datos": "El censo y la peste; preparativos del templo (1 Crónicas 21–29)"
+ },
+ {
+  "nombre": "Salomón sube al trono",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 133,
+  "pasaje": "1 Reyes 1–2"
+ },
+ {
+  "nombre": "El sueño de la sabiduría",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 134,
+  "pasaje": "1 Reyes 3:1-15"
+ },
+ {
+  "nombre": "Dos madres ante Salomón",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 135,
+  "pasaje": "1 Reyes 3:16-28"
+ },
+ {
+  "nombre": "Salomón construye el templo",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 136,
+  "pasaje": "1 Reyes 5–8",
+  "datos": "Versión paralela en 2 Crónicas 2–7"
+ },
+ {
+  "nombre": "La reina de Sabá",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 137,
+  "pasaje": "1 Reyes 9–10"
+ },
+ {
+  "nombre": "Salomón se aparta",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 138,
+  "pasaje": "1 Reyes 11"
+ },
+ {
+  "nombre": "El reino se divide",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 139,
+  "pasaje": "1 Reyes 12–14",
+  "datos": "Roboam y Jeroboam; reyes de Judá y de Israel hasta Acab (1 Reyes 15–16; 2 Crónicas 10–20)"
+ },
+ {
+  "nombre": "Elías y la viuda de Sarepta",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 140,
+  "pasaje": "1 Reyes 17"
+ },
+ {
+  "nombre": "Elías en el monte Carmelo",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 141,
+  "pasaje": "1 Reyes 18"
+ },
+ {
+  "nombre": "Elías en el monte Horeb",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 142,
+  "pasaje": "1 Reyes 19"
+ },
+ {
+  "nombre": "La viña de Nabot",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 143,
+  "pasaje": "1 Reyes 20–21"
+ },
+ {
+  "nombre": "El final de Acab",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 144,
+  "pasaje": "1 Reyes 22"
+ },
+ {
+  "nombre": "Elías sube al cielo",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 145,
+  "pasaje": "2 Reyes 1–2"
+ },
+ {
+  "nombre": "Eliseo: el aceite de la viuda y el hijo de la sunamita",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 146,
+  "pasaje": "2 Reyes 3–4"
+ },
+ {
+  "nombre": "Naamán, el general leproso",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 147,
+  "pasaje": "2 Reyes 5"
+ },
+ {
+  "nombre": "El hacha que flotó y el ejército ciego",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 148,
+  "pasaje": "2 Reyes 6:1-23"
+ },
+ {
+  "nombre": "Los cuatro leprosos de Samaria",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 149,
+  "pasaje": "2 Reyes 6:24–7"
+ },
+ {
+  "nombre": "Jehú y la reina Atalía",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 150,
+  "pasaje": "2 Reyes 8–11",
+  "datos": "Joás y la reparación del templo (2 Reyes 12; 2 Crónicas 24)"
+ },
+ {
+  "nombre": "Jonás huye de Dios",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 151,
+  "pasaje": "Jonás 1–2"
+ },
+ {
+  "nombre": "Jonás en Nínive",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 152,
+  "pasaje": "Jonás 3–4"
+ },
+ {
+  "nombre": "Amós y Oseas: profetas del norte",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 153,
+  "pasaje": "Amós 1–9; Oseas 1–3; 2 Reyes 13–15"
+ },
+ {
+  "nombre": "La caída de Samaria",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 154,
+  "pasaje": "2 Reyes 17"
+ },
+ {
+  "nombre": "Isaías ve la gloria de Dios",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 155,
+  "pasaje": "Isaías 6",
+  "datos": "Uzías, Jotam y Acaz, reyes de Judá (2 Reyes 15–16; 2 Crónicas 26–28)"
+ },
+ {
+  "nombre": "Ezequías y el ejército de Asiria",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 156,
+  "pasaje": "2 Reyes 18–19; Isaías 36–37",
+  "datos": "Miqueas, que profetizó en la misma época"
+ },
+ {
+  "nombre": "Ezequías enferma",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 157,
+  "pasaje": "2 Reyes 20; Isaías 38–39"
+ },
+ {
+  "nombre": "Isaías: consuelo y el Siervo sufriente",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 158,
+  "pasaje": "Isaías 40–55"
+ },
+ {
+  "nombre": "Manasés y Josías: el libro encontrado",
+  "origen": "Los reyes",
+  "fecha": "",
+  "n": 159,
+  "pasaje": "2 Reyes 21–23; 2 Crónicas 33–35",
+  "datos": "Nahúm, Habacuc y Sofonías"
+ },
+ {
+  "nombre": "Jeremías es llamado",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 160,
+  "pasaje": "Jeremías 1"
+ },
+ {
+  "nombre": "El alfarero y el yugo de Jeremías",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 161,
+  "pasaje": "Jeremías 18–19; 27–28"
+ },
+ {
+  "nombre": "Jeremías en la cisterna",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 162,
+  "pasaje": "Jeremías 36–38"
+ },
+ {
+  "nombre": "La caída de Jerusalén",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 163,
+  "pasaje": "2 Reyes 24–25; Lamentaciones",
+  "datos": "Abdías, profeta contra Edom"
+ },
+ {
+  "nombre": "Daniel y sus amigos en Babilonia",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 164,
+  "pasaje": "Daniel 1"
+ },
+ {
+  "nombre": "El sueño de Nabucodonosor",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 165,
+  "pasaje": "Daniel 2"
+ },
+ {
+  "nombre": "El horno de fuego",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 166,
+  "pasaje": "Daniel 3"
+ },
+ {
+  "nombre": "El rey que perdió la razón",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 167,
+  "pasaje": "Daniel 4"
+ },
+ {
+  "nombre": "La escritura en la pared",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 168,
+  "pasaje": "Daniel 5"
+ },
+ {
+  "nombre": "Daniel en el foso de los leones",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 169,
+  "pasaje": "Daniel 6"
+ },
+ {
+  "nombre": "Las visiones de Daniel",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 170,
+  "pasaje": "Daniel 7–12"
+ },
+ {
+  "nombre": "Ezequiel y los exiliados",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 171,
+  "pasaje": "Ezequiel 1–3"
+ },
+ {
+  "nombre": "El valle de los huesos secos",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 172,
+  "pasaje": "Ezequiel 37",
+  "datos": "El templo de la visión de Ezequiel (40–48)"
+ },
+ {
+  "nombre": "Ciro libera a los cautivos",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 173,
+  "pasaje": "Esdras 1–3; 2 Crónicas 36:22-23"
+ },
+ {
+  "nombre": "El segundo templo",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 174,
+  "pasaje": "Esdras 4–6",
+  "datos": "Hageo y Zacarías"
+ },
+ {
+  "nombre": "Ester es elegida reina",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 175,
+  "pasaje": "Ester 1–2"
+ },
+ {
+  "nombre": "El plan de Amán",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 176,
+  "pasaje": "Ester 3–5"
+ },
+ {
+  "nombre": "Purim: el pueblo se salva",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 177,
+  "pasaje": "Ester 6–10"
+ },
+ {
+  "nombre": "Esdras y la lectura de la ley",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 178,
+  "pasaje": "Esdras 7–10"
+ },
+ {
+  "nombre": "Nehemías reconstruye los muros",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 179,
+  "pasaje": "Nehemías 1–6"
+ },
+ {
+  "nombre": "El pueblo escucha la ley",
+  "origen": "Exilio y regreso",
+  "fecha": "",
+  "n": 180,
+  "pasaje": "Nehemías 8–13",
+  "datos": "Joel y Malaquías, últimos profetas"
+ },
+ {
+  "nombre": "Job: un hombre justo lo pierde todo",
+  "origen": "Poesía y sabiduría",
+  "fecha": "",
+  "n": 181,
+  "pasaje": "Job 1–2"
+ },
+ {
+  "nombre": "Los amigos de Job",
+  "origen": "Poesía y sabiduría",
+  "fecha": "",
+  "n": 182,
+  "pasaje": "Job 3–37"
+ },
+ {
+  "nombre": "Dios responde a Job",
+  "origen": "Poesía y sabiduría",
+  "fecha": "",
+  "n": 183,
+  "pasaje": "Job 38–42"
+ },
+ {
+  "nombre": "Los Salmos de David: del pastor al arrepentimiento",
+  "origen": "Poesía y sabiduría",
+  "fecha": "",
+  "n": 184,
+  "pasaje": "Salmos 23, 51, 91, 139"
+ },
+ {
+  "nombre": "Los Salmos: la canción del pueblo",
+  "origen": "Poesía y sabiduría",
+  "fecha": "",
+  "n": 185,
+  "pasaje": "Salmos 1, 19, 121, 150"
+ },
+ {
+  "nombre": "Proverbios: la sabiduría de Salomón",
+  "origen": "Poesía y sabiduría",
+  "fecha": "",
+  "n": 186,
+  "pasaje": "Proverbios"
+ },
+ {
+  "nombre": "Eclesiastés: vanidad de vanidades",
+  "origen": "Poesía y sabiduría",
+  "fecha": "",
+  "n": 187,
+  "pasaje": "Eclesiastés"
+ },
+ {
+  "nombre": "El Cantar de los Cantares",
+  "origen": "Poesía y sabiduría",
+  "fecha": "",
+  "n": 188,
+  "pasaje": "Cantares"
+ },
+ {
+  "nombre": "Los cuatrocientos años de silencio",
+  "origen": "Poesía y sabiduría",
+  "fecha": "",
+  "n": 189,
+  "pasaje": "Contexto histórico (no bíblico)",
+  "datos": "Persas, Alejandro Magno, Macabeos y Roma; marcar claramente que es contexto histórico"
+ },
+ {
+  "nombre": "El ángel anuncia a Zacarías",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 190,
+  "pasaje": "Lucas 1:5-25"
+ },
+ {
+  "nombre": "María y el ángel Gabriel",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 191,
+  "pasaje": "Lucas 1:26-56"
+ },
+ {
+  "nombre": "Nace Juan el Bautista",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 192,
+  "pasaje": "Lucas 1:57-80"
+ },
+ {
+  "nombre": "José y el sueño del ángel",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 193,
+  "pasaje": "Mateo 1:18-25",
+  "datos": "Genealogías de Jesús (Mateo 1:1-17; Lucas 3:23-38)"
+ },
+ {
+  "nombre": "El nacimiento en Belén",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 194,
+  "pasaje": "Lucas 2:1-20"
+ },
+ {
+  "nombre": "Simeón y Ana en el templo",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 195,
+  "pasaje": "Lucas 2:21-38"
+ },
+ {
+  "nombre": "Los magos de Oriente",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 196,
+  "pasaje": "Mateo 2:1-12"
+ },
+ {
+  "nombre": "La huida a Egipto",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 197,
+  "pasaje": "Mateo 2:13-23"
+ },
+ {
+  "nombre": "Jesús a los doce años en el templo",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 198,
+  "pasaje": "Lucas 2:41-52"
+ },
+ {
+  "nombre": "Juan el Bautista prepara el camino",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 199,
+  "pasaje": "Mateo 3:1-12",
+  "datos": "Paralelos: Marcos 1:1-8; Lucas 3:1-20; Juan 1:19-28"
+ },
+ {
+  "nombre": "El bautismo de Jesús",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 200,
+  "pasaje": "Mateo 3:13-17",
+  "datos": "Paralelos: Marcos 1:9-11; Lucas 3:21-22"
+ },
+ {
+  "nombre": "Las tentaciones en el desierto",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 201,
+  "pasaje": "Mateo 4:1-11",
+  "datos": "Paralelos: Marcos 1:12-13; Lucas 4:1-13"
+ },
+ {
+  "nombre": "Los primeros discípulos",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 202,
+  "pasaje": "Juan 1:35-51"
+ },
+ {
+  "nombre": "El agua convertida en vino en Caná",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 203,
+  "pasaje": "Juan 2:1-12"
+ },
+ {
+  "nombre": "Jesús limpia el templo",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 204,
+  "pasaje": "Juan 2:13-25"
+ },
+ {
+  "nombre": "Nicodemo, de noche",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 205,
+  "pasaje": "Juan 3"
+ },
+ {
+  "nombre": "La mujer samaritana",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 206,
+  "pasaje": "Juan 4:1-42",
+  "datos": "El hijo del oficial real, sanado en Caná (Juan 4:46-54)"
+ },
+ {
+  "nombre": "Rechazado en Nazaret",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 207,
+  "pasaje": "Lucas 4:16-30"
+ },
+ {
+  "nombre": "La pesca milagrosa",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 208,
+  "pasaje": "Lucas 5:1-11",
+  "datos": "Paralelos: Mateo 4:18-22; Marcos 1:16-20"
+ },
+ {
+  "nombre": "El paralítico que bajaron por el techo",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 209,
+  "pasaje": "Marcos 2:1-12",
+  "datos": "Sanidades en Capernaúm: la suegra de Pedro y el leproso (Marcos 1:29-45)"
+ },
+ {
+  "nombre": "Mateo, el cobrador de impuestos",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 210,
+  "pasaje": "Mateo 9:9-13",
+  "datos": "Paralelos: Marcos 2:13-17; Lucas 5:27-32"
+ },
+ {
+  "nombre": "Los doce apóstoles",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 211,
+  "pasaje": "Lucas 6:12-16",
+  "datos": "Paralelos: Mateo 10:1-4; Marcos 3:13-19"
+ },
+ {
+  "nombre": "El Sermón del Monte: las bienaventuranzas",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 212,
+  "pasaje": "Mateo 5"
+ },
+ {
+  "nombre": "El Padrenuestro y las aves del cielo",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 213,
+  "pasaje": "Mateo 6"
+ },
+ {
+  "nombre": "La casa sobre la roca",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 214,
+  "pasaje": "Mateo 7"
+ },
+ {
+  "nombre": "El siervo del centurión",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 215,
+  "pasaje": "Mateo 8:5-13",
+  "datos": "Paralelo: Lucas 7:1-10"
+ },
+ {
+  "nombre": "El hijo de la viuda de Naín",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 216,
+  "pasaje": "Lucas 7:11-17"
+ },
+ {
+  "nombre": "La mujer que ungió los pies de Jesús",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 217,
+  "pasaje": "Lucas 7:36-50"
+ },
+ {
+  "nombre": "La parábola del sembrador",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 218,
+  "pasaje": "Mateo 13:1-23",
+  "datos": "Otras parábolas del reino: la semilla de mostaza, el tesoro y la perla (Mateo 13:24-52; Marcos 4)"
+ },
+ {
+  "nombre": "Jesús calma la tormenta",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 219,
+  "pasaje": "Marcos 4:35-41",
+  "datos": "Paralelos: Mateo 8:23-27; Lucas 8:22-25"
+ },
+ {
+  "nombre": "El endemoniado de Gadara",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 220,
+  "pasaje": "Marcos 5:1-20"
+ },
+ {
+  "nombre": "La hija de Jairo y la mujer del flujo de sangre",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 221,
+  "pasaje": "Marcos 5:21-43"
+ },
+ {
+  "nombre": "La muerte de Juan el Bautista",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 222,
+  "pasaje": "Marcos 6:14-29",
+  "datos": "Paralelo: Mateo 14:1-12"
+ },
+ {
+  "nombre": "Cinco panes y dos peces",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 223,
+  "pasaje": "Juan 6:1-15",
+  "datos": "Paralelos: Mateo 14:13-21; Marcos 6:30-44; Lucas 9:10-17"
+ },
+ {
+  "nombre": "Jesús camina sobre el agua",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 224,
+  "pasaje": "Mateo 14:22-33"
+ },
+ {
+  "nombre": "Yo soy el pan de vida",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 225,
+  "pasaje": "Juan 6:22-71"
+ },
+ {
+  "nombre": "Pedro confiesa quién es Jesús",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 226,
+  "pasaje": "Mateo 16:13-28",
+  "datos": "Paralelos: Marcos 8:27-9:1; Lucas 9:18-27"
+ },
+ {
+  "nombre": "La transfiguración",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 227,
+  "pasaje": "Mateo 17:1-13",
+  "datos": "Paralelos: Marcos 9:2-13; Lucas 9:28-36"
+ },
+ {
+  "nombre": "El buen samaritano",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 228,
+  "pasaje": "Lucas 10:25-37"
+ },
+ {
+  "nombre": "Marta y María",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 229,
+  "pasaje": "Lucas 10:38-42"
+ },
+ {
+  "nombre": "La oveja perdida y la moneda perdida",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 230,
+  "pasaje": "Lucas 15:1-10"
+ },
+ {
+  "nombre": "El hijo pródigo",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 231,
+  "pasaje": "Lucas 15:11-32"
+ },
+ {
+  "nombre": "El ciego de nacimiento",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 232,
+  "pasaje": "Juan 9"
+ },
+ {
+  "nombre": "El buen pastor",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 233,
+  "pasaje": "Juan 10"
+ },
+ {
+  "nombre": "La resurrección de Lázaro",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 234,
+  "pasaje": "Juan 11"
+ },
+ {
+  "nombre": "El joven rico",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 235,
+  "pasaje": "Mateo 19:16-30",
+  "datos": "Paralelos: Marcos 10:17-31; Lucas 18:18-30"
+ },
+ {
+  "nombre": "Zaqueo, el cobrador subido al árbol",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 236,
+  "pasaje": "Lucas 19:1-10",
+  "datos": "El ciego Bartimeo (Marcos 10:46-52); los diez leprosos (Lucas 17:11-19)"
+ },
+ {
+  "nombre": "La entrada triunfal en Jerusalén",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 237,
+  "pasaje": "Mateo 21:1-11",
+  "datos": "Paralelos: Marcos 11:1-11; Lucas 19:28-44; Juan 12:12-19"
+ },
+ {
+  "nombre": "Las últimas enseñanzas en el templo",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 238,
+  "pasaje": "Mateo 21:12–25",
+  "datos": "La viuda y sus dos monedas; parábolas de los talentos y las diez vírgenes; el mayor mandamiento; la higuera sin frutos"
+ },
+ {
+  "nombre": "La unción en Betania y el pacto de Judas",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 239,
+  "pasaje": "Mateo 26:1-16",
+  "datos": "Paralelos: Marcos 14:1-11; Juan 12:1-8"
+ },
+ {
+  "nombre": "La última cena",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 240,
+  "pasaje": "Lucas 22:7-38",
+  "datos": "Paralelos: Mateo 26:17-30; Marcos 14:12-26; el lavatorio de pies (Juan 13)"
+ },
+ {
+  "nombre": "Las palabras de despedida",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 241,
+  "pasaje": "Juan 14–17"
+ },
+ {
+  "nombre": "Getsemaní: la oración y el arresto",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 242,
+  "pasaje": "Mateo 26:36-56",
+  "datos": "Paralelos: Marcos 14:32-52; Lucas 22:39-53; Juan 18:1-12"
+ },
+ {
+  "nombre": "Jesús ante el Sanedrín y la negación de Pedro",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 243,
+  "pasaje": "Mateo 26:57-75",
+  "datos": "Paralelos: Marcos 14:53-72; Lucas 22:54-71; Juan 18:13-27"
+ },
+ {
+  "nombre": "Jesús ante Pilato y Herodes",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 244,
+  "pasaje": "Juan 18:28–19:16",
+  "datos": "Paralelos: Mateo 27:1-26; Marcos 15:1-15; Lucas 23:1-25; muerte de Judas (Mateo 27:3-10)"
+ },
+ {
+  "nombre": "La crucifixión",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 245,
+  "pasaje": "Lucas 23:26-43",
+  "datos": "Paralelos: Mateo 27:27-44; Marcos 15:16-32; Juan 19:17-27"
+ },
+ {
+  "nombre": "La muerte y la sepultura de Jesús",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 246,
+  "pasaje": "Mateo 27:45-66",
+  "datos": "Paralelos: Marcos 15:33-47; Lucas 23:44-56; Juan 19:28-42"
+ },
+ {
+  "nombre": "La tumba vacía",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 247,
+  "pasaje": "Juan 20:1-18",
+  "datos": "Paralelos: Mateo 28:1-15; Marcos 16:1-8; Lucas 24:1-12"
+ },
+ {
+  "nombre": "El camino a Emaús",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 248,
+  "pasaje": "Lucas 24:13-35"
+ },
+ {
+  "nombre": "Tomás y sus dudas",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 249,
+  "pasaje": "Juan 20:19-31"
+ },
+ {
+  "nombre": "Desayuno junto al lago: Pedro restaurado",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 250,
+  "pasaje": "Juan 21"
+ },
+ {
+  "nombre": "La gran comisión y la ascensión",
+  "origen": "Vida de Jesús",
+  "fecha": "",
+  "n": 251,
+  "pasaje": "Mateo 28:16-20; Hechos 1:1-11"
+ },
+ {
+  "nombre": "Pentecostés",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 252,
+  "pasaje": "Hechos 1:12–2"
+ },
+ {
+  "nombre": "El cojo de la puerta Hermosa",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 253,
+  "pasaje": "Hechos 3–4"
+ },
+ {
+  "nombre": "Ananías y Safira",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 254,
+  "pasaje": "Hechos 5"
+ },
+ {
+  "nombre": "Esteban, el primer mártir",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 255,
+  "pasaje": "Hechos 6–7"
+ },
+ {
+  "nombre": "Felipe y el etíope",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 256,
+  "pasaje": "Hechos 8"
+ },
+ {
+  "nombre": "Saulo camino a Damasco",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 257,
+  "pasaje": "Hechos 9:1-31"
+ },
+ {
+  "nombre": "Pedro y Cornelio",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 258,
+  "pasaje": "Hechos 9:32–11"
+ },
+ {
+  "nombre": "Pedro escapa de la cárcel",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 259,
+  "pasaje": "Hechos 12"
+ },
+ {
+  "nombre": "Primer viaje: Bernabé y Pablo",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 260,
+  "pasaje": "Hechos 13–14",
+  "datos": "Carta relacionada: Gálatas"
+ },
+ {
+  "nombre": "El concilio de Jerusalén",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 261,
+  "pasaje": "Hechos 15"
+ },
+ {
+  "nombre": "Filipos: el carcelero y el terremoto",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 262,
+  "pasaje": "Hechos 16"
+ },
+ {
+  "nombre": "Tesalónica, Berea y Atenas",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 263,
+  "pasaje": "Hechos 17",
+  "datos": "Cartas relacionadas: 1 y 2 Tesalonicenses"
+ },
+ {
+  "nombre": "Pablo en Corinto",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 264,
+  "pasaje": "Hechos 18"
+ },
+ {
+  "nombre": "Tres años en Éfeso",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 265,
+  "pasaje": "Hechos 19",
+  "datos": "Carta relacionada: 2 Corintios"
+ },
+ {
+  "nombre": "La despedida de Éfeso",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 266,
+  "pasaje": "Hechos 20–21:16"
+ },
+ {
+  "nombre": "Pablo arrestado en Jerusalén",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 267,
+  "pasaje": "Hechos 21:17–23"
+ },
+ {
+  "nombre": "Pablo ante Félix, Festo y Agripa",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 268,
+  "pasaje": "Hechos 24–26"
+ },
+ {
+  "nombre": "Naufragio y llegada a Roma",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 269,
+  "pasaje": "Hechos 27–28",
+  "datos": "Cartas escritas desde la cárcel: Colosenses y Filemón"
+ },
+ {
+  "nombre": "Romanos: la carta que explica todo",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 270,
+  "pasaje": "Romanos"
+ },
+ {
+  "nombre": "1 Corintios: el amor",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 271,
+  "pasaje": "1 Corintios 13, 15"
+ },
+ {
+  "nombre": "Efesios: la armadura de Dios",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 272,
+  "pasaje": "Efesios"
+ },
+ {
+  "nombre": "Filipenses: alegría desde la cárcel",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 273,
+  "pasaje": "Filipenses"
+ },
+ {
+  "nombre": "Timoteo y Tito: las últimas cartas de Pablo",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 274,
+  "pasaje": "1-2 Timoteo; Tito"
+ },
+ {
+  "nombre": "Hebreos: mejor que todo lo anterior",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 275,
+  "pasaje": "Hebreos"
+ },
+ {
+  "nombre": "Santiago: la fe que actúa",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 276,
+  "pasaje": "Santiago"
+ },
+ {
+  "nombre": "Pedro: cartas a los que sufren",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 277,
+  "pasaje": "1-2 Pedro"
+ },
+ {
+  "nombre": "Juan: la carta del amor",
+  "origen": "La iglesia primitiva",
+  "fecha": "",
+  "n": 278,
+  "pasaje": "1-3 Juan; Judas"
+ },
+ {
+  "nombre": "Juan en Patmos y las siete iglesias",
+  "origen": "Apocalipsis",
+  "fecha": "",
+  "n": 279,
+  "pasaje": "Apocalipsis 1–3"
+ },
+ {
+  "nombre": "El trono en el cielo y el libro sellado",
+  "origen": "Apocalipsis",
+  "fecha": "",
+  "n": 280,
+  "pasaje": "Apocalipsis 4–5"
+ },
+ {
+  "nombre": "Los siete sellos",
+  "origen": "Apocalipsis",
+  "fecha": "",
+  "n": 281,
+  "pasaje": "Apocalipsis 6–7"
+ },
+ {
+  "nombre": "Las siete trompetas",
+  "origen": "Apocalipsis",
+  "fecha": "",
+  "n": 282,
+  "pasaje": "Apocalipsis 8–11"
+ },
+ {
+  "nombre": "La mujer, el dragón y las bestias",
+  "origen": "Apocalipsis",
+  "fecha": "",
+  "n": 283,
+  "pasaje": "Apocalipsis 12–14"
+ },
+ {
+  "nombre": "Las copas y la caída de Babilonia",
+  "origen": "Apocalipsis",
+  "fecha": "",
+  "n": 284,
+  "pasaje": "Apocalipsis 15–18"
+ },
+ {
+  "nombre": "El jinete del caballo blanco y el juicio final",
+  "origen": "Apocalipsis",
+  "fecha": "",
+  "n": 285,
+  "pasaje": "Apocalipsis 19–20"
+ },
+ {
+  "nombre": "Cielo nuevo y tierra nueva",
+  "origen": "Apocalipsis",
+  "fecha": "",
+  "n": 286,
+  "pasaje": "Apocalipsis 21–22"
+ }
+]
