@@ -21,7 +21,7 @@ video:
   fps: 30
   fuente_subtitulos: "Arial"              # en Windows existe; en Mac usá "Helvetica"
   tamano_subtitulos: 66
-  margen_subtitulos: 0.19                 # distancia al borde inferior (0.19 = abajo, sin tapar la imagen ni los botones de Shorts)
+  margen_subtitulos: 0.27                 # distancia al borde inferior: arriba del nombre del canal y el título de YouTube
   palabras_subtitulo: 3                   # palabras por cartel
   musica_volumen: 0.12                    # 0.0 = sin música; poné mp3 en assets/musica/
 

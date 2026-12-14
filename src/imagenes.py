@@ -48,7 +48,12 @@ def _generadores(config: dict) -> list:
             for mod in m.get("cloudflare_modelos", ["@cf/black-forest-labs/flux-2-klein-4b"])]
 
 
+SUFIJO_ANATOMIA = (" Anatomically correct people, each hand with exactly five normal fingers, no extra or elongated fingers, "
+                   "no floating or disembodied hands, no close-up of hands, whole figures only, no text or letters.")
+
+
 def ilustrar(prompts: list, carpeta: Path, config: dict) -> list:
+    prompts = [p.rstrip() + SUFIJO_ANATOMIA for p in prompts]
     generadores = _generadores(config)
     rutas = []
     for i, prompt in enumerate(prompts):
