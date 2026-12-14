@@ -56,7 +56,7 @@ modelos:
 
 voz:
   proveedor: "gemini"                     # "gemini" (GRATIS con límite diario), "edge" (GRATIS) o "elevenlabs" (pago)
-  respaldo: "edge"                        # si Gemini llega al límite, el video entero se narra con esta
+  respaldo: ""                            # sin voz de respaldo: si Gemini no tiene cuota, no se publica con voz robótica; reintenta a las 06:00
   gemini_modelo: "gemini-3.8-flash-tts"
   gemini_voz: "Sulafat"                      # probá también: Puck, Zephyr, Sulafat, Achird
   gemini_estilo: "warm, calm and caring storyteller, gentle expressive intonation, unhurried but fluid pace, like telling a beloved story to the family"

@@ -97,11 +97,24 @@ def main():
     p.add_argument("--sin-subir", action="store_true", help="genera el video sin subirlo")
     p.add_argument("--cantidad", type=int, default=0, help="cuántos videos hacer")
     p.add_argument("--no-listado", action="store_true", help="sube como no listado para revisarlo antes")
+    p.add_argument("--solo-si-falta", action="store_true",
+                   help="reintento: produce solo si no se publicó un Short en las últimas 20 horas")
     args = p.parse_args()
 
     cargar_env()
     config = cargar_config()
     log = configurar_logs("produccion")
+    if args.solo_si_falta:
+        from datetime import timedelta
+        limite = datetime.now() - timedelta(hours=20)
+        for h in estado.historial():
+            try:
+                if h.get("tipo") == "short" and h.get("estado") == "publicado" and datetime.fromisoformat(h["fecha"]) > limite:
+                    log.info("Ya se publicó un Short en las últimas 20 horas (%s). No hace falta reintentar.", h.get("titulo"))
+                    return
+            except Exception:
+                continue
+        log.info("No hay Short en las últimas 20 horas: produzco el que falta.")
     subir = config["youtube"]["subir"] and not args.sin_subir
     if args.no_listado:
         config["youtube"]["privacidad"] = "unlisted"
