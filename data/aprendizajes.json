@@ -1,9 +1,9 @@
 {
-  "resumen": "El canal ha mostrado un avance positivo con 8.255 vistas totales en 8 Shorts analizados, destacando muy alta retención (% promedio visto superior al 100% en varios videos) y un buen ritmo de conversión de suscriptores (43 en total). Se observa que las preguntas directas al inicio y los títulos empáticos orientados a problemas cotidianos ('Cuando sientas...') generan el mayor engagement.",
+  "resumen": "El canal continúa creciendo de manera sólida superando las 13.000 vistas totales y alcanzando 66 suscriptores con 18 videos publicados. Los títulos en forma de pregunta directa o enfocados en situaciones emocionales cotidianas ('Cuando sientas...', '¿Cómo...?' ) siguen demostrando una retención superior al 100%, consolidando una base leal de audiencia.",
   "aprendizajes": [
-    "Los títulos formulados como preguntas directas o situaciones emocionales cotidianas ('¿Cómo dominar el enojo...?', 'Cuando sientas que el apuro...') impulsan fuertemente la retención y los likes.",
-    "El formato de versículos con pregunta inicial y los ganchos emocionales superan consistentemente el 100% de retención frente a enfoques más descriptivos.",
-    "El video sobre Génesis 8 ('Cuando sientas que Dios te olvidó') tuvo un rendimiento notablemente inferior en vistas (278) y retención (52.31%), lo que indica que ese ángulo específico o narrativa conectó menos con la audiencia."
+    "Los títulos formulados como preguntas directas o situaciones emocionales cotidianas impulsan fuertemente la retención por encima del 100% y la conversión de suscriptores.",
+    "El punto fijo del horario de publicación a las 19:30 hs se ha mantenido por defecto, pero dado que el canal supera las 2 semanas con métricas estables, es momento imperativo de probar un horario alternativo para evaluar mejoras en el tráfico inicial.",
+    "Evitar los formatos puramente descriptivos o títulos genéricos ya que muestran caídas notables en el porcentaje promedio visto y menor interés de la audiencia."
   ],
   "formatos_ganadores": [
     "versiculo_pregunta",
@@ -13,9 +13,9 @@
     "detalle_del_texto de pasajes largos sin un anclaje emocional fuerte"
   ],
   "regiones_o_temas_a_priorizar": [
-    "Historias de Génesis centradas en dilemas humanos y personajes (Adán y Eva, Caín y Abel, Noé)"
+    "Historias de patriarcas y dilemas humanos en Génesis (Abram, Noé, Adán y Eva)"
   ],
-  "experimento_de_la_semana": "Mantener la publicación diaria pero experimentar cambiando el horario fijo de las 19:30 hs a las 12:30 hs (hora de Argentina) durante 4 días para evaluar si el tráfico inicial y el porcentaje visto mejoran en comparación con el horario habitual.",
+  "experimento_de_la_semana": "Modificar el horario de publicación fijo de las 19:30 hs a las 12:30 hs (hora de Argentina) durante 4 días consecutivos para comparar si las vistas y la retención en las primeras horas mejoran frente al horario histórico.",
   "confianza": "media",
-  "fecha": "2026-12-14T11:58:05"
+  "fecha": "2026-12-21T18:37:43"
 }
